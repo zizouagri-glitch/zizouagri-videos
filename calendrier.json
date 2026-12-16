@@ -1,5 +1,5 @@
 {
-  "_explication": "Calendrier de publication YouTube de ZizouAgri. statut : a_approuver (créée, en attente de l'accord d'Ibrahima) -> approuvee (Ibrahima a dit oui; la tâche quotidienne peut la téléverser) -> programmee (téléversée sur YouTube, sortie à 18 h heure de Toronto). Ne jamais téléverser une entrée qui n'est pas 'approuvee'.",
+  "_explication": "Calendrier de publication YouTube de ZizouAgri. statut : a_approuver (créée, en attente de l'accord d'Ibrahima) -> approuvee (Ibrahima a dit oui; la tâche quotidienne peut la téléverser) -> programmee (téléversée sur YouTube, sortie à 18 h heure de Toronto). Ne jamais téléverser une entrée qui n'est pas 'approuvee'. Champ optionnel 'type' : 'short' (par défaut, Short vertical) ou 'recap' (vidéo longue du dimanche qui réunit les Shorts de la semaine, créée par moteur/recap.py). Champ optionnel 'heure' : heure de sortie si différente de heure_sortie. Il peut y avoir plusieurs entrées le même jour.",
   "heure_sortie": "18:00",
   "fuseau": "America/Toronto",
   "compte_youtube_windsor": "212837",
@@ -136,6 +136,28 @@
         "farming tips"
       ],
       "statut": "approuvee",
+      "youtube_id": null
+    },
+    {
+      "date": "2026-12-27",
+      "heure": "12:00",
+      "type": "recap",
+      "fichier": "recap-2026-12-16.mp4",
+      "titre": "8 astuces agricoles en 5 minutes : sol, pH, compost, engrais et plus",
+      "description": "Le récap de la semaine : échantillon de sol, rotation des cultures, hydroponie, pH, plantes de couverture, engrais N-P-K, piège jaune et compost, en 5 minutes. 🌱 Abonne-toi pour une astuce agricole chaque jour !\n\nEN: This week's 8 farming tips in 5 minutes, with French narration and English subtitles.\n\n0:00 Introduction\n0:05 Prélever un échantillon de sol : 4 règles d'or\n0:45 Pourquoi faire une rotation des cultures ?\n1:23 De la laitue sans terre : l'hydroponie expliquée\n2:00 Le pH du sol : pourquoi c'est si important\n2:38 Plantes de couverture : protège ton sol !\n3:15 10-10-10 : que veulent dire les chiffres N-P-K ?\n3:53 Le secret du piège jaune contre les insectes\n4:30 Le compost en 4 étapes faciles\n5:08 Fin\n\n#agriculture #astuceagricole #agronomie #sol #compost #jardinage #farmingtips",
+      "tags": [
+        "agriculture",
+        "astuce agricole",
+        "agronomie",
+        "analyse de sol",
+        "pH du sol",
+        "compost",
+        "engrais NPK",
+        "rotation des cultures",
+        "hydroponie",
+        "farming tips"
+      ],
+      "statut": "a_approuver",
       "youtube_id": null
     }
   ]

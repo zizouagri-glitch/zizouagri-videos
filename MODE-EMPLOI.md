@@ -12,6 +12,7 @@ Les vidéos sont dessinées en code (Python + cairo + ffmpeg), sans tournage. La
 - `moteur/music.py` : musique de fond originale (aucune musique protégée).
 - `moteur/voix.py` : voix off + sous-titres FR/EN incrustés (appelé par construire.py quand la semaine définit `NARRATION`).
 - `moteur/installer.sh` : installe cairocffi, piper-tts, la voix fr_FR-siwis-medium et la police Montserrat.
+- `moteur/recap.py` : vidéo longue YouTube (paysage, chapitres) qui réunit les Shorts d'une semaine : `videos/recap-<date>.mp4`.
 - `sous-titres/` : les sous-titres de chaque vidéo en .srt (fr et en), créés automatiquement.
 - `videos/` : les MP4 publiés (liens publics utilisés par YouTube).
 - `semaines/AAAA-MM-JJ/semaine.py` : le code des vidéos de chaque semaine (AAAA-MM-JJ = date de la 1re vidéo).
@@ -21,7 +22,7 @@ Les vidéos sont dessinées en code (Python + cairo + ffmpeg), sans tournage. La
 ## Étapes de la tâche du lundi
 1. `sh moteur/installer.sh` (cairocffi, voix Piper, police Montserrat ; ffmpeg et Pillow sont en général déjà installés).
    La voix vient de raw.githubusercontent.com (huggingface est bloqué). Ne pas utiliser l'ancien modèle v0.0.2 de rhasspy/piper : il perd les voyelles nasales.
-2. Lire `sujets-publies.md` et `calendrier.json`. La semaine à créer couvre les 7 jours qui suivent la dernière date du calendrier.
+2. Lire `sujets-publies.md` et `calendrier.json`. La semaine à créer couvre les 7 jours qui suivent la dernière date d'un Short du calendrier (ignorer les entrées `"type": "recap"`).
 3. Choisir 7 sujets nouveaux, variés entre les thèmes préférés. Un sujet = une idée simple et concrète, utile au grand public,
    aux jeunes agriculteurs et aux étudiants. Vérifier chaque chiffre et chaque fait par une recherche web (de préférence des sources
    gouvernementales ou universitaires : MAAARO/Ontario, Agriculture Canada, services de vulgarisation). Pas de marques, pas de logos,
@@ -60,6 +61,12 @@ Les vidéos sont dessinées en code (Python + cairo + ffmpeg), sans tournage. La
    par vidéo pendant une étape (`ffmpeg -ss 8 -i videos/NN.mp4 -frames:v 1 x.jpg`), la REGARDER (sous-titres lisibles, rien d'important caché).
 7. Ajouter 7 entrées dans `calendrier.json` avec `"statut": "a_approuver"` : date, fichier, titre (< 100 caractères, finit par « #Shorts »),
    description (2 phrases + « Abonne-toi pour une astuce agricole chaque jour ! » + une ligne « EN: » qui résume en anglais + 5 à 8 mots-clics), tags (ajouter « farming tips »). Ajouter les sujets à `sujets-publies.md`, et ajouter les 7 textes à la fin de `TEXTES-TIKTOK.md` (même format : date — titre, fichier, bloc « Texte »).
+7b. Récapitulatif (vidéo longue) : `python3 moteur/recap.py <date du 1er Short> <date du 7e Short> --planche`, REGARDER les images
+   de /tmp/recap/ (titres lisibles, pas coupés), puis sans `--planche`. Regarder une image extraite au milieu de la vidéo.
+   Ajouter une entrée au calendrier : date = le premier dimanche APRÈS le dernier Short de la semaine, `"heure": "12:00"`,
+   `"type": "recap"`, fichier `recap-<date>.mp4`, titre accrocheur SANS #Shorts (< 100 caractères), description = 1 phrase qui résume
+   + « Abonne-toi pour une astuce agricole chaque jour ! » + ligne « EN: » + les CHAPITRES affichés par recap.py (tels quels) + mots-clics,
+   `"statut": "a_approuver"`. Pas de texte TikTok pour le récap (trop long pour TikTok).
 8. `git add -A && git commit && git push` (avec `-c push.negotiate=true`).
 9. Envoyer à Ibrahima les 7 vidéos (SendUserFile) et le tableau date / titre / description, puis lui demander d'approuver.
 10. Quand Ibrahima répond oui (pour tout ou partie), passer les entrées approuvées à `"statut": "approuvee"`, pousser, et confirmer.
