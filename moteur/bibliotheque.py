@@ -210,32 +210,82 @@ def peel(c, x, y, s, kind, a=1, rot=0):
     c.restore()
 
 # ---------------- generic scenes ----------------
-def make_hook(lbl, illus, line1, big, line2, banner):
+EN_COL = (0.10, 0.36, 0.55)
+
+def text_it(c, s, cx, y, size, col, alpha=1):
+    c.select_font_face(FONT, cairo.FONT_SLANT_ITALIC, cairo.FONT_WEIGHT_NORMAL); c.set_font_size(size)
+    e = c.text_extents(s); c.set_source_rgba(*col, alpha)
+    c.move_to(cx - e.width / 2 - e.x_bearing, y); c.show_text(s)
+
+def wrap_it(c, s, size, maxw):
+    c.select_font_face(FONT, cairo.FONT_SLANT_ITALIC, cairo.FONT_WEIGHT_NORMAL); c.set_font_size(size)
+    lines, cur = [], ""
+    for w_ in s.split(" "):
+        t_ = (cur + " " + w_).strip()
+        if c.text_extents(t_).x_advance > maxw and cur: lines.append(cur); cur = w_
+        else: cur = t_
+    lines.append(cur); return lines
+
+def caption2(c, t, a, big, small=None, en=None):
+    """Bandeau de légende : titre FR, phrase FR, sous-titre anglais (bas fixe à y=1615)."""
+    nb = len(wrap(c, big, 64, 880)); hb = nb * 76
+    ns = len(wrap(c, small, 42, 880, bold=False)) if small else 0; hs = ns * 52 + (14 if small else 0)
+    ne = len(wrap_it(c, en, 38, 860)) if en else 0; he = ne * 46 + (26 if en else 0)
+    h = 60 + hb + hs + he; top = 1615 - h
+    p, dy = appear(t, a, 0.5)
+    c.save(); c.translate(0, dy)
+    rr(c, 60, top, W - 120, h, 40); c.set_source_rgba(1, 1, 1, 0.94 * p); c.fill()
+    y = top + 30 + 58
+    para(c, big, W / 2, y, 64, DG, p, maxw=880, lh=76 / 64); y += hb
+    if small:
+        p2, _ = appear(t, a + 0.6, 0.5)
+        y += 4; para(c, small, W / 2, y, 42, BR, p2, bold=False, maxw=880, lh=52 / 42); y += ns * 52 + 10
+    if en:
+        p3, _ = appear(t, a + 1.0, 0.5)
+        c.move_to(260, y - 30); c.line_to(W - 260, y - 30); c.set_source_rgba(*EN_COL, 0.25 * p3); c.set_line_width(2); c.stroke()
+        y += 8
+        for i, l in enumerate(wrap_it(c, en, 38, 860)):
+            text_it(c, l, W / 2, y + i * 46, 38, EN_COL, p3)
+    c.restore()
+    return top
+
+def make_hook(lbl, illus, line1, big, line2, banner, en=None):
     def f(c, t, D):
         bg(c); header2(c, t, lbl, None)
         illus(c, t)
+        y0 = 1080 if not en else 1050
         p1, d1 = appear(t, 0.3, 0.4)
-        text_c(c, line1, W / 2, 1080 + d1, 56, BR, p1, bold=False)
+        text_c(c, line1, W / 2, y0 + d1, 56, BR, p1, bold=False)
         p2, d2 = appear(t, 0.9, 0.35)
-        c.save(); para(c, big, W / 2, 1170 + d2, 82, DG, p2, maxw=940); c.restore()
+        c.save(); para(c, big, W / 2, y0 + 90 + d2, 82, DG, p2, maxw=940); c.restore()
         n = len(wrap(c, big, 82, 940))
+        yb = y0 + 90 + (n - 1) * 100
         if line2:
             p3, d3 = appear(t, 1.6, 0.4)
-            text_c(c, line2, W / 2, 1170 + n * 100 + d3, 52, G, p3)
+            yb += 100
+            text_c(c, line2, W / 2, yb + d3, 52, G, p3)
         p4, d4 = appear(t, 2.8, 0.5)
-        nb = len(wrap(c, banner, 58, 840))
-        rr(c, 90, 1400 + d4, W - 180, 100 + 71 * nb, 40); c.set_source_rgba(*DG, p4); c.fill()
-        para(c, banner, W / 2, 1400 + 50 + 52 + d4, 58, CREAM, p4, maxw=840)
+        nb = len(wrap(c, banner, 58, 840)); ne = len(wrap_it(c, en, 38, 840)) if en else 0
+        h = 100 + 71 * nb + (ne * 46 + 16 if en else 0)
+        top = 1400 if not en else max(yb + 50, 1400 - (h - 170))
+        rr(c, 90, top + d4, W - 180, h, 40); c.set_source_rgba(*DG, p4); c.fill()
+        para(c, banner, W / 2, top + 50 + 52 + d4, 58, CREAM, p4, maxw=840)
+        if en:
+            for i, l in enumerate(wrap_it(c, en, 38, 840)):
+                text_it(c, l, W / 2, top + 50 + 52 + nb * 71 + 6 + i * 46 + d4, 38, Y, p4)
     return f
 
-def make_step(lbl, n, illus, big, small):
+def make_step(lbl, n, illus, big, small, en=None):
     def f(c, t, D):
         bg(c); header2(c, t, lbl, n)
+        if en:
+            c.save(); c.translate(540, 380); c.scale(0.9, 0.9); c.translate(-540, -380)
         illus(c, t)
-        caption(c, t, 0.4, big, small)
+        if en: c.restore()
+        caption2(c, t, 0.4, big, small, en)
     return f
 
-def make_cta(lbl, l1, l2):
+def make_cta(lbl, l1, l2, en=None):
     def f(c, t, D):
         bg(c)
         c.move_to(240, 1000); c.curve_to(360, 900, 720, 900, 840, 1000); c.close_path()
@@ -245,6 +295,8 @@ def make_cta(lbl, l1, l2):
         text_c(c, l1, W / 2, 360 + d, 62, BR, p, bold=False)
         font(c, 74); sz = min(74, 74 * 940 / c.text_extents(l2).x_advance)
         text_c(c, l2, W / 2, 450 + d, sz, DG, p)
+        if en:
+            text_it(c, en, W / 2, 525 + d, min(40, 40 * 940 / max(1, (lambda: (c.select_font_face(FONT, cairo.FONT_SLANT_ITALIC, cairo.FONT_WEIGHT_NORMAL), c.set_font_size(40), c.text_extents(en).x_advance)[2])()) ), EN_COL, p)
         p2, d2 = appear(t, 1.6, 0.5)
         sc = 1 + 0.04 * math.sin(max(0, t - 2.2) * 5)
         c.save(); c.translate(W / 2, 1230 + d2); c.scale(sc, sc)
@@ -253,13 +305,18 @@ def make_cta(lbl, l1, l2):
         text_c(c, "pour une astuce agricole", 0, 62, 40, CREAM, p2, bold=False)
         c.restore()
         text_c(c, "chaque jour", W / 2, 1420 + d2, 60, DG, p2)
+        if en:
+            text_it(c, "Follow for a daily farming tip!", W / 2, 1495 + d2, 40, EN_COL, p2)
     return f
 
-def video(lbl, hook, steps, cta):
-    sc = [("h", make_hook(lbl, *hook), 4.5)]
+def video(lbl, hook, steps, cta, en=None):
+    """en (optionnel) = {"hook": "...", "steps": ["...", x4], "cta": "..."} : sous-titres anglais."""
+    en = en or {}
+    sc = [("h", make_hook(lbl, *hook, en=en.get("hook")), 4.5)]
     for i, (ill, big, small) in enumerate(steps):
-        sc.append((f"p{i+1}", make_step(lbl, i + 1, ill, big, small), 7.0))
-    sc.append(("c", make_cta(lbl, *cta), 5.0))
+        e = en["steps"][i] if en.get("steps") else None
+        sc.append((f"p{i+1}", make_step(lbl, i + 1, ill, big, small, e), 7.0))
+    sc.append(("c", make_cta(lbl, *cta, en=en.get("cta")), 5.0))
     return sc
 
 # ================= 1. ROTATION =================
@@ -351,7 +408,8 @@ ROT = video("ROTATION DES CULTURES",
      (r2, "Les légumineuses ajoutent de l'azote", "Soya, pois et trèfle captent l'azote de l'air grâce à leurs racines"),
      (r3, "Moins de mauvaises herbes", "Changer de culture perturbe leur cycle"),
      (r4, "Exemple : maïs, soya, blé", "Une rotation de 3 ans courante en Ontario")],
-    ("Change de culture,", "garde ton sol en santé !"))
+    ("Change de culture,", "garde ton sol en santé !"),
+    en={'hook': 'Same crop, same field, every year? Pests love it!', 'steps': ['Break the pest and disease cycle', 'Legumes add nitrogen from the air', 'Fewer weeds: changing crops disrupts them', 'Example: corn, soybeans, wheat over 3 years'], 'cta': 'Rotate your crops, keep your soil healthy!'})
 
 # ================= 2. HYDROPONIE =================
 def tank(c, x, y, w, h, a=1, raft=True, roots=1.0, dots_t=None):
@@ -449,7 +507,8 @@ HYD = video("LAITUE EN HYDROPONIE",
      (h2, "Une pompe fait circuler l'eau", "Les racines reçoivent eau, nutriments et oxygène"),
      (h3, "Surveille le pH et l'EC", "pH autour de 5,5 à 6,5 ; l'EC indique la quantité d'engrais"),
      (h4, "Récolte en 4 à 6 semaines", "Après la transplantation, selon la variété")],
-    ("Pas de terre,", "mais plein de saveur !"))
+    ("Pas de terre,", "mais plein de saveur !"),
+    en={'hook': 'Fresh lettuce without soil? Yes, with hydroponics!', 'steps': ['Roots grow in water with dissolved nutrients', 'A pump moves water, nutrients and oxygen', 'Check pH (5.5 to 6.5) and EC (fertilizer level)', 'Harvest 4 to 6 weeks after transplanting'], 'cta': 'No soil, full of flavour!'})
 
 # ================= 3. pH =================
 def p_hook(c, t):
@@ -511,7 +570,8 @@ PH = video("LE pH DU SOL",
      (p2, "La plupart des cultures aiment 6 à 7", "C'est là que les nutriments sont le plus disponibles"),
      (p3, "Sol trop acide ? Ajoute de la chaux", "La chaux agricole fait remonter le pH"),
      (p4, "Mesure-le avec une analyse de sol", "Environ tous les 3 ans, au même endroit")],
-    ("Le bon pH,", "un engrais mieux utilisé !"))
+    ("Le bon pH,", "un engrais mieux utilisé !"),
+    en={'hook': 'Soil pH can waste your fertilizer!', 'steps': ['pH measures acidity: below 7 acidic, above 7 basic', 'Most crops prefer a pH of 6 to 7', 'Too acidic? Add lime to raise the pH', 'Test your soil about every 3 years'], 'cta': 'The right pH means better-used fertilizer!'})
 
 # ================= 4. COUVERTURE =================
 def rain(c, t, x0, x1, y0, y1, a=1):
@@ -613,7 +673,8 @@ COV = video("PLANTES DE COUVERTURE",
      (c2, "Elles nourrissent le sol", "Plus de matière organique, et de l'azote avec les légumineuses"),
      (c3, "Elles étouffent les mauvaises herbes", "Elles prennent la place et la lumière"),
      (c4, "Exemples à essayer", "Seigle d'automne, trèfle rouge, radis fourrager")],
-    ("Ne laisse jamais", "ton sol tout nu !"))
+    ("Ne laisse jamais", "ton sol tout nu !"),
+    en={'hook': 'Bare soil washes away. Cover crops are the fix!', 'steps': ['They protect the soil from erosion', 'They add organic matter, and legumes add nitrogen', 'They smother weeds', 'Try fall rye, red clover or forage radish'], 'cta': 'Never leave your soil bare!'})
 
 # ================= 5. NPK =================
 def n_hook(c, t):
@@ -676,7 +737,8 @@ NPK = video("N-P-K : L'ENGRAIS",
      (n2, "2e chiffre : P, le phosphore", "Pour les racines et l'énergie de la plante"),
      (n3, "3e chiffre : K, le potassium", "Pour la résistance : eau, maladies, froid"),
      (n4, "Ce sont des % du poids du sac", "20 kg de 10-10-10 = 2 kg d'azote (P et K exprimés en P2O5 et K2O)")],
-    ("Lis l'étiquette,", "nourris mieux tes plantes !"))
+    ("Lis l'étiquette,", "nourris mieux tes plantes !"),
+    en={'hook': '3 numbers on every fertilizer bag. What do they mean?', 'steps': ['1st number: N, nitrogen, for leaves and growth', '2nd number: P, phosphorus, for roots and energy', '3rd number: K, potassium, for plant resilience', '% of bag weight: 20 kg of 10-10-10 = 2 kg of N'], 'cta': 'Read the label, feed your plants better!'})
 
 # ================= 6. PIÈGE JAUNE =================
 def y_hook(c, t):
@@ -747,7 +809,8 @@ TRAP = video("LE PIÈGE JAUNE",
      (y2, "Ils restent collés", "Le carton est couvert d'une colle qui ne sèche pas"),
      (y3, "C'est un outil de dépistage", "Compte les insectes chaque semaine pour savoir quand agir"),
      (y4, "Place-le juste au-dessus des plantes", "Et remonte-le à mesure qu'elles poussent")],
-    ("Un carton jaune,", "un œil sur tes ravageurs !"))
+    ("Un carton jaune,", "un œil sur tes ravageurs !"),
+    en={'hook': 'Why does this yellow card catch so many insects?', 'steps': ['The colour yellow attracts many insects', 'They get stuck in glue that never dries', 'A scouting tool: count insects every week', 'Hang it just above the plants, raise it as they grow'], 'cta': 'A yellow card keeps an eye on your pests!'})
 
 # ================= 7. COMPOST =================
 def k_hook(c, t):
@@ -826,7 +889,8 @@ COMP = video("LE COMPOST",
      (k2, "Garde-le humide", "Comme une éponge essorée"),
      (k3, "Retourne-le pour l'aérer", "Les microbes travaillent : le tas peut dépasser 55 °C"),
      (k4, "Prêt en quelques mois", "Brun foncé, friable, il sent la terre")],
-    ("Moins de déchets,", "plus de fertilité !"))
+    ("Moins de déchets,", "plus de fertilité !"),
+    en={'hook': "Food scraps in the trash? That's free fertilizer!", 'steps': ['Mix greens (nitrogen) and browns (carbon)', 'Keep it moist like a wrung-out sponge', 'Turn it for air: the pile can top 55 °C', 'Ready in a few months: dark and earthy-smelling'], 'cta': 'Less waste, more fertility!'})
 
 VIDEOS = {"rotation": ROT, "hydroponie": HYD, "ph": PH, "couverture": COV, "npk": NPK, "piege": TRAP, "compost": COMP}
 
