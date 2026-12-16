@@ -1,0 +1,56 @@
+1
+00:00:00,250 --> 00:00:02,716
+Every fertilizer bag has three numbers.
+
+2
+00:00:02,716 --> 00:00:04,450
+But what do they mean?
+
+3
+00:00:04,750 --> 00:00:06,908
+The 1st number is N, nitrogen,
+
+4
+00:00:06,908 --> 00:00:09,697
+for leaves and growth.
+
+5
+00:00:11,750 --> 00:00:13,761
+The 2nd is P, phosphorus,
+
+6
+00:00:13,761 --> 00:00:17,242
+for roots and the plant's energy.
+
+7
+00:00:18,750 --> 00:00:20,726
+The 3rd is K, potassium,
+
+8
+00:00:20,726 --> 00:00:22,770
+to resist drought,
+
+9
+00:00:22,770 --> 00:00:24,974
+disease and cold.
+
+10
+00:00:25,750 --> 00:00:27,580
+They are percentages by weight.
+
+11
+00:00:27,580 --> 00:00:30,395
+20 kg of 10-10-10 contains 2 kg of nitrogen.
+
+12
+00:00:32,750 --> 00:00:35,046
+Read the label, feed your plants better!
+
+13
+00:00:35,046 --> 00:00:36,872
+Subscribe for a farming tip
+
+14
+00:00:36,872 --> 00:00:37,450
+every day!
+

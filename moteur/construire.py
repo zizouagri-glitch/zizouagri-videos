@@ -5,7 +5,10 @@ Usage :
   python3 moteur/construire.py semaines/2026-12-24/semaine.py             # vidéos finales dans videos/
 
 Le module de la semaine doit définir VIDEOS = {"NN-nom-de-fichier": scenes, ...}
-(scenes = résultat de video(...) de bibliotheque.py).
+(scenes = résultat de video(...) de bibliotheque.py, SANS le paramètre en=).
+Il doit aussi définir NARRATION = {"NN-nom-de-fichier": [(texte_lu, sous_titres_fr, sous_titres_en), ...]}
+(une entrée par scène) : voix off française + sous-titres FR/EN incrustés, voir voix.py.
+Les sous-titres sont aussi écrits en .srt dans sous-titres/.
 """
 import sys, os, importlib.util, subprocess, shutil
 ICI = os.path.dirname(os.path.abspath(__file__)); RACINE = os.path.dirname(ICI)
@@ -29,7 +32,15 @@ def main():
         out = os.path.join(os.environ.get("SORTIE", os.path.join(RACINE, "videos")), f"{nom}.mp4"); tmp = out + ".part.mp4"
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{work}/silent.mp4", "-i", f"{work}/music.wav", "-map", "0:v", "-map", "1:a",
                         "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", tmp], check=True)
-        os.replace(tmp, out); print("vidéo", out, D, "s")
+        narr = getattr(sem, "NARRATION", {}).get(nom)
+        if narr:
+            import voix
+            voix.ajouter_voix(tmp, [d for _, _, d in scenes], narr, out, os.path.join(RACINE, "sous-titres"), work)
+            os.remove(tmp)
+        else:
+            print("ATTENTION : pas de NARRATION pour", nom, "(vidéo sans voix ni sous-titres)")
+            os.replace(tmp, out)
+        print("vidéo", out, D, "s")
 
 if __name__ == "__main__":
     main()

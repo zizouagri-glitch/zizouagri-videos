@@ -1,0 +1,56 @@
+1
+00:00:00,250 --> 00:00:02,716
+Sur chaque sac d'engrais, trois chiffres.
+
+2
+00:00:02,716 --> 00:00:04,450
+Mais ils veulent dire quoi ?
+
+3
+00:00:04,750 --> 00:00:06,908
+Le 1er chiffre, c'est N, l'azote,
+
+4
+00:00:06,908 --> 00:00:09,697
+pour les feuilles et la croissance.
+
+5
+00:00:11,750 --> 00:00:13,761
+Le 2e, c'est P, le phosphore,
+
+6
+00:00:13,761 --> 00:00:17,242
+pour les racines et l'énergie de la plante.
+
+7
+00:00:18,750 --> 00:00:20,726
+Le 3e, c'est K, le potassium,
+
+8
+00:00:20,726 --> 00:00:22,770
+pour résister au manque d'eau,
+
+9
+00:00:22,770 --> 00:00:24,974
+aux maladies et au froid.
+
+10
+00:00:25,750 --> 00:00:27,580
+Ce sont des pourcentages du poids.
+
+11
+00:00:27,580 --> 00:00:30,395
+20 kg de 10-10-10 contiennent 2 kg d'azote.
+
+12
+00:00:32,750 --> 00:00:35,046
+Lis l'étiquette, nourris mieux tes plantes !
+
+13
+00:00:35,046 --> 00:00:36,872
+Abonne-toi pour une astuce agricole
+
+14
+00:00:36,872 --> 00:00:37,450
+chaque jour !
+

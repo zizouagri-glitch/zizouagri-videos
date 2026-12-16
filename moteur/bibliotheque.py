@@ -310,8 +310,9 @@ def make_cta(lbl, l1, l2, en=None):
     return f
 
 def video(lbl, hook, steps, cta, en=None):
-    """en (optionnel) = {"hook": "...", "steps": ["...", x4], "cta": "..."} : sous-titres anglais."""
-    en = en or {}
+    """en : ancien paramètre (ligne anglaise dans les cartes), désormais ignoré.
+    L'anglais passe par les sous-titres FR/EN incrustés de voix.py (NARRATION dans le module de la semaine)."""
+    en = {}
     sc = [("h", make_hook(lbl, *hook, en=en.get("hook")), 4.5)]
     for i, (ill, big, small) in enumerate(steps):
         e = en["steps"][i] if en.get("steps") else None
@@ -908,7 +909,8 @@ def render_scenes(scenes, workdir):
                               "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
                               "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
         for f in range(int(round(D * FPS))):
-            p.stdin.write(bytes(draw2(fn, f / FPS, D, i == 0).get_data()))
+            surf = draw2(fn, f / FPS, D, i == 0); surf.flush()   # garder la surface en vie pendant la copie
+            p.stdin.write(bytes(surf.get_data()))
         p.stdin.close()
         if p.wait() != 0: raise RuntimeError(f"ffmpeg a échoué pour la scène {i}")
         os.replace(tmp, out); files.append(out)
