@@ -42,7 +42,7 @@ Les vidéos sont dessinées en code (Python + cairo + ffmpeg), sans tournage. La
    (chevauchements, texte coupé, dessin illisible) et corriger avant de continuer. Regarder aussi 1 ou 2 images au milieu des animations.
 6. Construire : `python3 moteur/construire.py semaines/<date>/semaine.py` (crée les MP4 dans `videos/`).
 7. Ajouter 7 entrées dans `calendrier.json` avec `"statut": "a_approuver"` : date, fichier, titre (< 100 caractères, finit par « #Shorts »),
-   description (2 phrases + « Abonne-toi pour une astuce agricole chaque jour ! » + une ligne « EN: » qui résume en anglais + 5 à 8 mots-clics), tags (ajouter « farming tips »). Ajouter les sujets à `sujets-publies.md`.
+   description (2 phrases + « Abonne-toi pour une astuce agricole chaque jour ! » + une ligne « EN: » qui résume en anglais + 5 à 8 mots-clics), tags (ajouter « farming tips »). Ajouter les sujets à `sujets-publies.md`, et ajouter les 7 textes à la fin de `TEXTES-TIKTOK.md` (même format : date — titre, fichier, bloc « Texte »).
 8. `git add -A && git commit && git push` (avec `-c push.negotiate=true`).
 9. Envoyer à Ibrahima les 7 vidéos (SendUserFile) et le tableau date / titre / description, puis lui demander d'approuver.
 10. Quand Ibrahima répond oui (pour tout ou partie), passer les entrées approuvées à `"statut": "approuvee"`, pousser, et confirmer.
