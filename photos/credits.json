@@ -1,0 +1,41 @@
+{
+ "_explication": {
+  "note": "Une entrée par photo de photos/ : titre Wikimedia, auteur, licence, lien. Les crédits vont dans la description YouTube (python3 moteur/photos.py credits ...)."
+ },
+ "compost-bac-vert-brun.jpg": {
+  "titre": "Copped Hall kitchen walled garden, compost bin, Essex, England 2.jpg",
+  "auteur": "Acabashi",
+  "licence": "CC BY-SA 4.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Copped_Hall_kitchen_walled_garden,_compost_bin,_Essex,_England_2.jpg"
+ },
+ "compost-epluchures.jpg": {
+  "titre": "A small portion for compost.jpg",
+  "auteur": "BogTar201213",
+  "licence": "CC BY-SA 4.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:A_small_portion_for_compost.jpg"
+ },
+ "compost-humide-vers.jpg": {
+  "titre": "Abono orgánico y lombrices.JPG",
+  "auteur": "KatyaMSL",
+  "licence": "CC BY-SA 4.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Abono_org%C3%A1nico_y_lombrices.JPG"
+ },
+ "compost-mur.jpg": {
+  "titre": "Aire des lutins entretiens JP 2.jpg",
+  "auteur": "Compost'Tout",
+  "licence": "CC BY 4.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Aire_des_lutins_entretiens_JP_2.jpg"
+ },
+ "compost-retourner.jpg": {
+  "titre": "Aire des lutins entretiens JP 3.jpg",
+  "auteur": "Compost'Tout",
+  "licence": "CC BY 4.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Aire_des_lutins_entretiens_JP_3.jpg"
+ },
+ "pousse-sol.jpg": {
+  "titre": "Seedling Portulaca or succulent green sprouts in garden soil.jpg",
+  "auteur": "Gkm563",
+  "licence": "CC0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Seedling_Portulaca_or_succulent_green_sprouts_in_garden_soil.jpg"
+ }
+}
