@@ -29,6 +29,12 @@
   "licence": "CC BY 4.0",
   "lien": "https://commons.wikimedia.org/wiki/File:Aire_des_lutins_entretiens_JP_3.jpg"
  },
+ "couv-erosion.jpg": {
+  "titre": "\"Soil Erosion in Salem\".jpg",
+  "auteur": "Thamizhpparithi Maari",
+  "licence": "CC BY-SA 3.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:%22Soil_Erosion_in_Salem%22.jpg"
+ },
  "hydro-accroche.jpg": {
   "titre": "Coltura idroponica.jpg",
   "auteur": "Beatrice Rescazzi",
@@ -65,11 +71,41 @@
   "licence": "Public domain",
   "lien": "https://commons.wikimedia.org/wiki/File:20210302-PJK-FPAC-0184_TONED.jpg"
  },
+ "ph-arrosage.jpg": {
+  "titre": "Arrosage des cultures.JPG",
+  "auteur": "Dinkum",
+  "licence": "CC0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Arrosage_des_cultures.JPG"
+ },
+ "ph-chaux.jpg": {
+  "titre": "Spreading lime on a Devon field.jpg",
+  "auteur": "Mark Robinson",
+  "licence": "CC BY 2.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Spreading_lime_on_a_Devon_field.jpg"
+ },
  "ph-engrais-champ.jpg": {
   "titre": "Fertiliser field.JPG",
   "auteur": "Cherubino",
   "licence": "CC BY-SA 3.0",
   "lien": "https://commons.wikimedia.org/wiki/File:Fertiliser_field.JPG"
+ },
+ "ph-metre.jpg": {
+  "titre": "PH meter in a glass of slightly alkaline water.jpg",
+  "auteur": "AgrisR",
+  "licence": "CC BY-SA 4.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:PH_meter_in_a_glass_of_slightly_alkaline_water.jpg"
+ },
+ "ph-potager.jpg": {
+  "titre": "Beautiful garden.jpg",
+  "auteur": "Tiny5Time",
+  "licence": "CC BY-SA 4.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Beautiful_garden.jpg"
+ },
+ "ph-prelevement.jpg": {
+  "titre": "Soil Testing - 26-HK-203-16 - DPLA - 99b778ae281df5b7da57677118266dfd.JPG",
+  "auteur": "Department of Homeland Security. U.S. Coast Guard. 3/1/2003",
+  "licence": "Public domain",
+  "lien": "https://commons.wikimedia.org/wiki/File:Soil_Testing_-_26-HK-203-16_-_DPLA_-_99b778ae281df5b7da57677118266dfd.JPG"
  },
  "pousse-sol.jpg": {
   "titre": "Seedling Portulaca or succulent green sprouts in garden soil.jpg",
