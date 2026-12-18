@@ -51,14 +51,14 @@
         "astuce agricole",
         "farming tips"
       ],
-      "statut": "programmee",
-      "youtube_id": "ce-JW247W40"
+      "statut": "approuvee",
+      "youtube_id": null
     },
     {
       "date": "2026-12-19",
       "fichier": "04-ph-du-sol.mp4",
       "titre": "Le pH du sol : pourquoi c'est si important #Shorts",
-      "description": "Ton engrais peut être gaspillé à cause du pH ! Pourquoi viser 6 à 7, et comment le corriger avec de la chaux. 🧪 Abonne-toi pour une astuce agricole chaque jour !\n\nEN: Soil pH can waste your fertilizer. Aim for 6 to 7 and correct it with lime.\n\n#phdusol #agriculture #analysedesol #chaux #agronomie #astuceagricole",
+      "description": "Ton engrais peut être gaspillé à cause du pH ! Pourquoi viser 6 à 7, et comment le corriger avec de la chaux. 🧪 Abonne-toi pour une astuce agricole chaque jour !\n\nEN: Soil pH can waste your fertilizer. Aim for 6 to 7 and correct it with lime.\n\n#phdusol #agriculture #analysedesol #chaux #agronomie #astuceagricole\n\nPhotos : Wikimedia Commons\n- Cherubino, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Fertiliser_field.JPG\n- AgrisR, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:PH_meter_in_a_glass_of_slightly_alkaline_water.jpg\n- Tiny5Time, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Beautiful_garden.jpg\n- Mark Robinson, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Spreading_lime_on_a_Devon_field.jpg\n- Department of Homeland Security. U.S. Coast Guard. 3/1/2003, Public domain, https://commons.wikimedia.org/wiki/File:Soil_Testing_-_26-HK-203-16_-_DPLA_-_99b778ae281df5b7da57677118266dfd.JPG\n- Dinkum, CC0, https://commons.wikimedia.org/wiki/File:Arrosage_des_cultures.JPG",
       "tags": [
         "pH du sol",
         "agriculture",
@@ -75,7 +75,7 @@
       "date": "2026-12-20",
       "fichier": "05-plantes-de-couverture.mp4",
       "titre": "Plantes de couverture : protège ton sol ! #Shorts",
-      "description": "Un sol nu, c'est un sol qui s'en va ! Seigle, trèfle, radis : les plantes de couverture protègent et nourrissent ton sol. 🌿 Abonne-toi pour une astuce agricole chaque jour !\n\nEN: Bare soil washes away. Cover crops protect and feed your soil.\n\n#plantesdecouverture #agriculturedurable #erosion #santedusol #agriculture #astuceagricole",
+      "description": "Un sol nu, c'est un sol qui s'en va ! Seigle, trèfle, radis : les plantes de couverture protègent et nourrissent ton sol. 🌿 Abonne-toi pour une astuce agricole chaque jour !\n\nEN: Bare soil washes away. Cover crops protect and feed your soil.\n\n#plantesdecouverture #agriculturedurable #erosion #santedusol #agriculture #astuceagricole\n\nPhotos : Wikimedia Commons\n- Thamizhpparithi Maari, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:%22Soil_Erosion_in_Salem%22.jpg\n- Alan Manson, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:2004_0609_Italian_ryegrass_cover_crop.jpg\n- Cassiville, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Hairy_vetch_cover_crop.jpg\n- Ethanstuckey, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:A_cover_crop_of_Tillage_Radish_in_early_November.jpg\n- USDA NRCS South Dakota, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Cover_crops_in_Northwestern_South_Dakota_2015_(20115558362).jpg\n- USDA NRCS South Dakota, Public domain, https://commons.wikimedia.org/wiki/File:Cover_Crops_in_Small_Grain,_Brookings_County,_SD_(19504908173).jpg",
       "tags": [
         "plantes de couverture",
         "agriculture durable",
@@ -91,7 +91,7 @@
       "date": "2026-12-21",
       "fichier": "06-engrais-npk.mp4",
       "titre": "10-10-10 : que veulent dire les chiffres N-P-K ? #Shorts",
-      "description": "10-10-10 sur un sac d'engrais, ça veut dire quoi ? On décode l'azote, le phosphore et le potassium. 🧑‍🌾 Abonne-toi pour une astuce agricole chaque jour !\n\nEN: What do the 3 numbers on a fertilizer bag mean? Nitrogen, phosphorus, potassium.\n\n#engrais #NPK #fertilisation #agriculture #jardinage #astuceagricole",
+      "description": "10-10-10 sur un sac d'engrais, ça veut dire quoi ? On décode l'azote, le phosphore et le potassium. 🧑‍🌾 Abonne-toi pour une astuce agricole chaque jour !\n\nEN: What do the 3 numbers on a fertilizer bag mean? Nitrogen, phosphorus, potassium.\n\n#engrais #NPK #fertilisation #agriculture #jardinage #astuceagricole\n\nPhotos : Wikimedia Commons\n- Genium, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Engrais-gardinier.jpg\n- Judgefloro, CC0, https://commons.wikimedia.org/wiki/File:9687Lettuce_Rizal_01.jpg\n- Ildar Sagdejev (Specious), CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2009-03-30_Lettuce_roots.jpg\n- Cassiville, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Barley_cover_crop_in_field.jpg\n- Wee Hong, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Compound_fertiliser.jpg\n- Gkm563, CC0, https://commons.wikimedia.org/wiki/File:Seedling_Portulaca_or_succulent_green_sprouts_in_garden_soil.jpg",
       "tags": [
         "engrais",
         "NPK",
@@ -108,7 +108,7 @@
       "date": "2026-12-22",
       "fichier": "07-piege-jaune.mp4",
       "titre": "Le secret du piège jaune contre les insectes #Shorts",
-      "description": "Pourquoi ce carton jaune attrape autant d'insectes ? Le secret d'un super outil de dépistage. 🟨🪰 Abonne-toi pour une astuce agricole chaque jour !\n\nEN: Why yellow sticky cards catch so many insects, and how to use them for scouting.\n\n#piegejaune #ravageurs #luttebiologique #serre #agriculture #astuceagricole",
+      "description": "Pourquoi ce carton jaune attrape autant d'insectes ? Le secret d'un super outil de dépistage. 🟨🪰 Abonne-toi pour une astuce agricole chaque jour !\n\nEN: Why yellow sticky cards catch so many insects, and how to use them for scouting.\n\n#piegejaune #ravageurs #luttebiologique #serre #agriculture #astuceagricole\n\nPhotos : Wikimedia Commons\n- StromBer, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:GelbstickerVoll.JPG\n- NobbiP, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Gew%C3%A4chshaus-Wei%C3%9Fe_Fliege_Trialeurodes_vaporariorum_5226.jpg\n- MEH Bergmann, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Tote_Zikaden_auf_Gelbtafel_Aufnahme_2015_Copyright_MEH_Bergmann.JPG\n- Ich, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Gelbsticker_mit_Trauerm%C3%BCcken.jpg\n- rupp.de, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Gelbtafel.JPG\n- Rasbak, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Aphis_fabae,_zwarte_bonenluis.jpg",
       "tags": [
         "piège jaune",
         "ravageurs",
@@ -125,7 +125,7 @@
       "date": "2026-12-23",
       "fichier": "08-compost.mp4",
       "titre": "Le compost en 4 étapes faciles #Shorts",
-      "description": "Tes épluchures à la poubelle ? C'est de l'engrais gratuit ! Fais ton compost en 4 étapes. ♻️🌱 Abonne-toi pour une astuce agricole chaque jour !\n\nEN: Turn food scraps into free fertilizer: compost in 4 steps.\n\n#compost #zerodechet #jardinage #agriculture #fertilite #astuceagricole",
+      "description": "Tes épluchures à la poubelle ? C'est de l'engrais gratuit ! Fais ton compost en 4 étapes. ♻️🌱 Abonne-toi pour une astuce agricole chaque jour !\n\nEN: Turn food scraps into free fertilizer: compost in 4 steps.\n\n#compost #zerodechet #jardinage #agriculture #fertilite #astuceagricole\n\nPhotos : Wikimedia Commons\n- BogTar201213, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:A_small_portion_for_compost.jpg\n- Acabashi, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Copped_Hall_kitchen_walled_garden,_compost_bin,_Essex,_England_2.jpg\n- KatyaMSL, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Abono_org%C3%A1nico_y_lombrices.JPG\n- Compost'Tout, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Aire_des_lutins_entretiens_JP_3.jpg\n- Compost'Tout, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Aire_des_lutins_entretiens_JP_2.jpg\n- Gkm563, CC0, https://commons.wikimedia.org/wiki/File:Seedling_Portulaca_or_succulent_green_sprouts_in_garden_soil.jpg",
       "tags": [
         "compost",
         "zéro déchet",
@@ -144,7 +144,7 @@
       "type": "recap",
       "fichier": "recap-2026-12-16.mp4",
       "titre": "8 astuces agricoles en 5 minutes : sol, pH, compost, engrais et plus",
-      "description": "Le récap de la semaine : échantillon de sol, rotation des cultures, hydroponie, pH, plantes de couverture, engrais N-P-K, piège jaune et compost, en 5 minutes. 🌱 Abonne-toi pour une astuce agricole chaque jour !\n\nEN: This week's 8 farming tips in 5 minutes, with French narration and English subtitles.\n\n0:00 Introduction\n0:05 Prélever un échantillon de sol : 4 règles d'or\n0:45 Pourquoi faire une rotation des cultures ?\n1:23 De la laitue sans terre : l'hydroponie expliquée\n2:00 Le pH du sol : pourquoi c'est si important\n2:38 Plantes de couverture : protège ton sol !\n3:15 10-10-10 : que veulent dire les chiffres N-P-K ?\n3:53 Le secret du piège jaune contre les insectes\n4:30 Le compost en 4 étapes faciles\n5:08 Fin\n\n#agriculture #astuceagricole #agronomie #sol #compost #jardinage #farmingtips",
+      "description": "Le récap de la semaine : échantillon de sol, rotation des cultures, hydroponie, pH, plantes de couverture, engrais N-P-K, piège jaune et compost, en 5 minutes. 🌱 Abonne-toi pour une astuce agricole chaque jour !\n\nEN: This week's 8 farming tips in 5 minutes, with French narration and English subtitles.\n\n0:00 Introduction\n0:05 Prélever un échantillon de sol : 4 règles d'or\n0:45 Pourquoi faire une rotation des cultures ?\n1:23 De la laitue sans terre : l'hydroponie expliquée\n2:00 Le pH du sol : pourquoi c'est si important\n2:38 Plantes de couverture : protège ton sol !\n3:15 10-10-10 : que veulent dire les chiffres N-P-K ?\n3:53 Le secret du piège jaune contre les insectes\n4:30 Le compost en 4 étapes faciles\n5:08 Fin\n\n#agriculture #astuceagricole #agronomie #sol #compost #jardinage #farmingtips\n\nPhotos : Wikimedia Commons, licences CC BY / CC BY-SA. Auteurs : Acabashi, AgrisR, Alan Manson, BogTar201213, Cassiville, Cherubino, Compost'Tout, Ethanstuckey, Genium, Ich, Ildar Sagdejev (Specious), Ildar Sagdejev (Specious) – derivative work: Kreuzschnabel, KatyaMSL, MEH Bergmann, Mark Robinson, NobbiP, Rasbak, Setiawanap, StromBer, Thamizhpparithi Maari, Tiny5Time, USDA NRCS South Dakota, Wee Hong, rupp.de. Crédits complets (liens et licences) : https://github.com/zizouagri-glitch/zizouagri-videos/blob/main/photos/credits.json",
       "tags": [
         "agriculture",
         "astuce agricole",

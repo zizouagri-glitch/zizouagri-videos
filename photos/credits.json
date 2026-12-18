@@ -29,11 +29,41 @@
   "licence": "CC BY 4.0",
   "lien": "https://commons.wikimedia.org/wiki/File:Aire_des_lutins_entretiens_JP_3.jpg"
  },
+ "couv-champ.jpg": {
+  "titre": "Cover crops in Northwestern South Dakota 2015 (20115558362).jpg",
+  "auteur": "USDA NRCS South Dakota",
+  "licence": "CC BY-SA 2.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Cover_crops_in_Northwestern_South_Dakota_2015_(20115558362).jpg"
+ },
  "couv-erosion.jpg": {
   "titre": "\"Soil Erosion in Salem\".jpg",
   "auteur": "Thamizhpparithi Maari",
   "licence": "CC BY-SA 3.0",
   "lien": "https://commons.wikimedia.org/wiki/File:%22Soil_Erosion_in_Salem%22.jpg"
+ },
+ "couv-radis.jpg": {
+  "titre": "A cover crop of Tillage Radish in early November.jpg",
+  "auteur": "Ethanstuckey",
+  "licence": "CC BY-SA 4.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:A_cover_crop_of_Tillage_Radish_in_early_November.jpg"
+ },
+ "couv-ray-grass.jpg": {
+  "titre": "2004 0609 Italian ryegrass cover crop.jpg",
+  "auteur": "Alan Manson",
+  "licence": "CC BY-SA 3.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:2004_0609_Italian_ryegrass_cover_crop.jpg"
+ },
+ "couv-sol-mains.jpg": {
+  "titre": "Cover Crops in Small Grain, Brookings County, SD (19504908173).jpg",
+  "auteur": "USDA NRCS South Dakota",
+  "licence": "Public domain",
+  "lien": "https://commons.wikimedia.org/wiki/File:Cover_Crops_in_Small_Grain,_Brookings_County,_SD_(19504908173).jpg"
+ },
+ "couv-vesce.jpg": {
+  "titre": "Hairy vetch cover crop.jpg",
+  "auteur": "Cassiville",
+  "licence": "CC BY-SA 4.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Hairy_vetch_cover_crop.jpg"
  },
  "hydro-accroche.jpg": {
   "titre": "Coltura idroponica.jpg",
@@ -71,6 +101,30 @@
   "licence": "Public domain",
   "lien": "https://commons.wikimedia.org/wiki/File:20210302-PJK-FPAC-0184_TONED.jpg"
  },
+ "npk-ble.jpg": {
+  "titre": "Barley cover crop in field.jpg",
+  "auteur": "Cassiville",
+  "licence": "CC BY-SA 4.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Barley_cover_crop_in_field.jpg"
+ },
+ "npk-feuilles.jpg": {
+  "titre": "9687Lettuce Rizal 01.jpg",
+  "auteur": "Judgefloro",
+  "licence": "CC0",
+  "lien": "https://commons.wikimedia.org/wiki/File:9687Lettuce_Rizal_01.jpg"
+ },
+ "npk-granules.jpg": {
+  "titre": "Compound fertiliser.jpg",
+  "auteur": "Wee Hong",
+  "licence": "CC BY-SA 4.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Compound_fertiliser.jpg"
+ },
+ "npk-sac.jpg": {
+  "titre": "Engrais-gardinier.jpg",
+  "auteur": "Genium",
+  "licence": "CC BY-SA 4.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Engrais-gardinier.jpg"
+ },
  "ph-arrosage.jpg": {
   "titre": "Arrosage des cultures.JPG",
   "auteur": "Dinkum",
@@ -106,6 +160,42 @@
   "auteur": "Department of Homeland Security. U.S. Coast Guard. 3/1/2003",
   "licence": "Public domain",
   "lien": "https://commons.wikimedia.org/wiki/File:Soil_Testing_-_26-HK-203-16_-_DPLA_-_99b778ae281df5b7da57677118266dfd.JPG"
+ },
+ "piege-aleurode.jpg": {
+  "titre": "Gewächshaus-Weiße Fliege Trialeurodes vaporariorum 5226.jpg",
+  "auteur": "NobbiP",
+  "licence": "CC BY-SA 3.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Gew%C3%A4chshaus-Wei%C3%9Fe_Fliege_Trialeurodes_vaporariorum_5226.jpg"
+ },
+ "piege-cicadelles.jpg": {
+  "titre": "Tote Zikaden auf Gelbtafel Aufnahme 2015 Copyright MEH Bergmann.JPG",
+  "auteur": "MEH Bergmann",
+  "licence": "CC BY-SA 4.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Tote_Zikaden_auf_Gelbtafel_Aufnahme_2015_Copyright_MEH_Bergmann.JPG"
+ },
+ "piege-jardin.jpg": {
+  "titre": "Gelbtafel.JPG",
+  "auteur": "rupp.de",
+  "licence": "CC BY-SA 3.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Gelbtafel.JPG"
+ },
+ "piege-moucherons.jpg": {
+  "titre": "Gelbsticker mit Trauermücken.jpg",
+  "auteur": "Ich",
+  "licence": "CC BY-SA 4.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Gelbsticker_mit_Trauerm%C3%BCcken.jpg"
+ },
+ "piege-plein.jpg": {
+  "titre": "GelbstickerVoll.JPG",
+  "auteur": "StromBer",
+  "licence": "CC BY-SA 3.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:GelbstickerVoll.JPG"
+ },
+ "piege-pucerons.jpg": {
+  "titre": "Aphis fabae, zwarte bonenluis.jpg",
+  "auteur": "Rasbak",
+  "licence": "CC BY-SA 3.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Aphis_fabae,_zwarte_bonenluis.jpg"
  },
  "pousse-sol.jpg": {
   "titre": "Seedling Portulaca or succulent green sprouts in garden soil.jpg",

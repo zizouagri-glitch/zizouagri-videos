@@ -39,7 +39,7 @@ VIDEOS = {
      ("3e chiffre : K, le potassium", "Pour la résistance : eau, maladies, froid"),
      ("Ce sont des % du poids du sac", "20 kg de 10-10-10 = 2 kg d'azote (P et K exprimés en P2O5 et K2O)")],
     ("Lis l'étiquette,", "nourris mieux tes plantes !"),
-    ["npk-sac.jpg", "npk-feuilles.jpg", "hydro-racines.jpg", "npk-ble.jpg", "npk-sacs.jpg", "npk-granules.jpg"]),
+    ["npk-sac.jpg", "npk-feuilles.jpg", "hydro-racines.jpg", "npk-ble.jpg", "npk-granules.jpg", "pousse-sol.jpg"]),
  "07-piege-jaune": video_photo("LE PIÈGE JAUNE",
     ("Pourquoi ce carton jaune", "attrape autant d'insectes ?", "Voici le secret du piège jaune."),
     [("Le jaune attire les insectes", "Pucerons ailés, aleurodes, thrips, petites mouches…"),

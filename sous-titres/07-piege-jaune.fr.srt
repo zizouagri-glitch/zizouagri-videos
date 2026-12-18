@@ -1,45 +1,45 @@
 1
-00:00:00,250 --> 00:00:01,610
+00:00:00,250 --> 00:00:01,594
 Pourquoi ce carton jaune
 
 2
-00:00:01,610 --> 00:00:03,641
+00:00:01,594 --> 00:00:03,606
 attrape autant d'insectes ?
 
 3
-00:00:04,750 --> 00:00:06,777
+00:00:04,750 --> 00:00:06,738
 Le jaune attire les pucerons ailés,
 
 4
-00:00:06,777 --> 00:00:10,115
+00:00:06,738 --> 00:00:10,022
 les aleurodes, les thrips et les petites mouches.
 
 5
-00:00:11,750 --> 00:00:14,066
+00:00:11,750 --> 00:00:14,052
 Ils restent collés, car le carton est couvert
 
 6
-00:00:14,066 --> 00:00:16,058
+00:00:14,052 --> 00:00:16,035
 d'une colle qui ne sèche pas.
 
 7
-00:00:18,750 --> 00:00:20,269
+00:00:18,750 --> 00:00:20,296
 C'est un outil de dépistage :
 
 8
-00:00:20,269 --> 00:00:22,050
+00:00:20,296 --> 00:00:22,109
 compte les insectes chaque semaine
 
 9
-00:00:22,050 --> 00:00:23,755
+00:00:22,109 --> 00:00:23,836
 pour savoir quand agir.
 
 10
-00:00:25,750 --> 00:00:27,578
+00:00:25,750 --> 00:00:27,545
 Place-le juste au-dessus des plantes,
 
 11
-00:00:27,578 --> 00:00:30,105
+00:00:27,545 --> 00:00:30,035
 et remonte-le à mesure qu'elles poussent.
 
 12
