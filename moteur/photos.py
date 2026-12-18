@@ -84,6 +84,7 @@ def fond(c, t, D, nom, sens=1, cadre=0.5):
 
 def _carte(c, lignes, top, p, dy, fond_col=WHITE, alpha=0.94):
     """lignes : [(texte, taille, couleur, gras)] ; dessine une carte arrondie centrée. Retourne le bas."""
+    lignes = [(s.replace(" !", "\u00a0!").replace(" ?", "\u00a0?"), sz, col, b) for s, sz, col, b in lignes]   # pas de « ! » seul en début de ligne
     hs = [len(wrap(c, s, sz, 860, b)) * sz * 1.2 for s, sz, _, b in lignes]
     h = 70 + sum(hs) + 16 * (len(lignes) - 1)
     rr(c, 80, top + dy, W - 160, h, 40); c.set_source_rgba(*fond_col, alpha * p); c.fill()
@@ -92,11 +93,12 @@ def _carte(c, lignes, top, p, dy, fond_col=WHITE, alpha=0.94):
         para(c, s, W / 2, y + sz * 0.9, sz, col, p, bold=b, maxw=860, lh=1.2); y += hh + 16
     return top + h
 
-def photo_hook(lbl, photo, ligne1, grand, bandeau):
+def photo_hook(lbl, photo, ligne1, grand, bandeau, ligne2=None):
     def f(c, t, D):
         fond(c, t, D, photo, 1); header2(c, t, lbl, None)
         p1, d1 = appear(t, 0.3, 0.45)
-        bas = _carte(c, [(ligne1, 54, BR, False), (grand, 80, DG, True)], 980, p1, d1)
+        lignes = [(ligne1, 54, BR, False), (grand, 80, DG, True)] + ([(ligne2, 52, G, True)] if ligne2 else [])
+        bas = _carte(c, lignes, 980 if not ligne2 else 900, p1, d1)
         p4, d4 = appear(t, 2.6, 0.5)
         if bandeau: _carte(c, [(bandeau, 56, CREAM, True)], bas + 40, p4, d4, DG, 0.95)
     return f
@@ -125,10 +127,10 @@ def photo_cta(photo, l1, l2):
 
 def video_photo(lbl, hook, steps, cta, photos):
     """Même découpage que video() (accroche 4,5 s, 4 étapes de 7 s, fin 5 s), mais sur photos.
-    hook = (ligne1, grand, bandeau) ; steps = [(grand, petit)] x4 ; cta = (l1, l2) ; photos = 6 noms de fichiers."""
+    hook = (ligne1, grand, bandeau) ou (ligne1, grand, bandeau, ligne2) ; steps = [(grand, petit)] x4 ; cta = (l1, l2) ; photos = 6 noms de fichiers."""
     assert len(photos) == len(steps) + 2, "il faut une photo pour l'accroche, une par étape et une pour la fin"
     for ph in photos:
-        assert os.path.exists(_chemin(ph)), f"photo introuvable : {ph}"
+        if not os.path.exists(_chemin(ph)): print("ATTENTION photo introuvable :", ph)
     sc = [("h", photo_hook(lbl, photos[0], *hook), 4.5)]
     for i, (g, p) in enumerate(steps):
         sc.append((f"p{i+1}", photo_step(lbl, i + 1, photos[i + 1], g, p, 1 if i % 2 == 0 else -1), 7.0))
@@ -142,8 +144,86 @@ def credits(noms):
     for n in dict.fromkeys(os.path.basename(x) for x in noms):
         if n not in cr: raise SystemExit(f"crédit manquant pour {n} dans photos/credits.json")
         e = cr[n]
+        if n.startswith("_"): continue
         if e.get("auteur"): lignes.append(f"{e['auteur']}, {e['licence']}, {e['lien']}")
     return "Photos : Wikimedia Commons\n" + "\n".join("- " + l for l in lignes) if lignes else ""
 
+# ---------- Wikimedia Commons (recherche et téléchargement) ----------
+UA = {"User-Agent": "agri-video-builder/1.0 (educational shorts; python-urllib)"}
+
+def _get(url):
+    """Télécharge en respectant la limite de débit de Wikimedia (attend sur 429 et « trop occupé »)."""
+    import urllib.request, urllib.error, time
+    for _ in range(15):
+        try:
+            d = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=120).read()
+        except urllib.error.HTTPError as e:
+            if e.code != 429: raise
+            w = int(e.headers.get("retry-after", 30)); print(f"(Wikimedia : attente {w} s)", file=sys.stderr); time.sleep(w + 2); continue
+        if url.startswith("https://commons.wikimedia.org/w/api.php"):
+            j = json.loads(d)
+            if "error" in j: print("(Wikimedia occupé, nouvel essai)", file=sys.stderr); time.sleep(20); continue
+            return j
+        return d
+    raise SystemExit("Wikimedia ne répond pas, réessayer plus tard")
+
+def _api(**p):
+    import urllib.parse
+    p.update(action="query", format="json")
+    return _get("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(p))
+
+def chercher(cat, n=60):
+    """Photos JPEG (>= 1600 px) d'une catégorie Commons : [(titre, largeur, hauteur, url_apercu)]."""
+    cat = cat if cat.startswith("Category:") else "Category:" + cat
+    r = _api(generator="categorymembers", gcmtitle=cat, gcmtype="file", gcmlimit=n, prop="imageinfo", iiprop="url|size|mime", iiurlwidth=330)
+    out = []
+    for pg in r.get("query", {}).get("pages", {}).values():
+        ii = (pg.get("imageinfo") or [{}])[0]
+        if ii.get("mime") == "image/jpeg" and max(ii["width"], ii["height"]) >= 1600:
+            out.append((pg["title"][5:], ii["width"], ii["height"], ii["thumburl"].split("?")[0].replace("thumb.wikimedia.org", "upload.wikimedia.org")))
+    return sorted(out)
+
+def souscats(cat):
+    cat = cat if cat.startswith("Category:") else "Category:" + cat
+    return [c["title"] for c in _api(list="categorymembers", cmtitle=cat, cmtype="subcat", cmlimit=100)["query"]["categorymembers"]]
+
+def apercus(cat, sortie):
+    """Planche d'aperçus numérotés d'une catégorie (pour choisir en regardant)."""
+    import io, time
+    from PIL import ImageDraw
+    items = chercher(cat); cw, ch = 260, 220
+    sheet = Image.new("RGB", (6 * cw, max(1, (len(items) + 5) // 6) * ch), "white"); d = ImageDraw.Draw(sheet)
+    for i, (t, w, h, u) in enumerate(items):
+        im = Image.open(io.BytesIO(_get(u))).convert("RGB"); im.thumbnail((cw - 6, ch - 26))
+        x, y = (i % 6) * cw, (i // 6) * ch; sheet.paste(im, (x + 3, y + 3)); d.text((x + 3, y + ch - 20), f"{i} {t[:34]}", fill="black")
+        print(i, t, w, h); time.sleep(1)
+    sheet.save(sortie, quality=80)
+
+def telecharger(nom, titre):
+    """Télécharge la photo `titre` de Commons dans photos/<nom> (2560 px max) et ajoute son crédit dans photos/credits.json."""
+    import io, re, html
+    titre = titre[5:] if titre.startswith("File:") else titre
+    r = _api(titles="File:" + titre, prop="imageinfo", iiprop="url|size|extmetadata")
+    pg = next(iter(r["query"]["pages"].values()))
+    if "imageinfo" not in pg: raise SystemExit(f"introuvable sur Commons : {titre}")
+    ii = pg["imageinfo"][0]; m = ii["extmetadata"]; g = lambda k: (m.get(k) or {}).get("value")
+    lic = g("LicenseShortName") or ""
+    if not re.match(r"(CC0|Public domain|CC BY(-SA)? [0-9.]+|PD)", lic, re.I): raise SystemExit(f"licence non acceptée : {lic}")
+    u = ii["url"].split("?")[0]
+    if ii["width"] > 1920: u = u.replace("/commons/", "/commons/thumb/", 1) + "/1920px-" + u.rsplit("/", 1)[1]   # tailles standard seulement
+    im = Image.open(io.BytesIO(_get(u))).convert("RGB"); im.thumbnail((2560, 2560))
+    os.makedirs(DOSSIER, exist_ok=True); im.save(os.path.join(DOSSIER, nom), quality=85)
+    fc = os.path.join(DOSSIER, "credits.json"); cr = json.load(open(fc, encoding="utf-8")) if os.path.exists(fc) else {}
+    strip = lambda x: html.unescape(re.sub("<[^>]+>", "", x or "")).strip()
+    cr[nom] = dict(titre=titre, auteur=strip(g("Artist")), licence=lic, lien=ii["descriptionurl"])
+    json.dump(dict(sorted(cr.items())), open(fc, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print("ok", nom, im.size, lic)
+
 if __name__ == "__main__":
-    if sys.argv[1:2] == ["credits"]: print(credits(sys.argv[2:]))
+    cmd, args = (sys.argv[1] if len(sys.argv) > 1 else ""), sys.argv[2:]
+    if cmd == "credits": print(credits(args))
+    elif cmd == "chercher": [print(t, w, h) for t, w, h, _ in chercher(args[0])]
+    elif cmd == "souscats": print("\n".join(souscats(args[0])))
+    elif cmd == "apercus": apercus(args[0], args[1])
+    elif cmd == "telecharger": telecharger(args[0], args[1])
+    else: print(__doc__)

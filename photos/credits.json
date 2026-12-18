@@ -1,7 +1,4 @@
 {
- "_explication": {
-  "note": "Une entrée par photo de photos/ : titre Wikimedia, auteur, licence, lien. Les crédits vont dans la description YouTube (python3 moteur/photos.py credits ...)."
- },
  "compost-bac-vert-brun.jpg": {
   "titre": "Copped Hall kitchen walled garden, compost bin, Essex, England 2.jpg",
   "auteur": "Acabashi",
@@ -32,10 +29,55 @@
   "licence": "CC BY 4.0",
   "lien": "https://commons.wikimedia.org/wiki/File:Aire_des_lutins_entretiens_JP_3.jpg"
  },
+ "hydro-accroche.jpg": {
+  "titre": "Coltura idroponica.jpg",
+  "auteur": "Beatrice Rescazzi",
+  "licence": "CC0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Coltura_idroponica.jpg"
+ },
+ "hydro-laitues.jpg": {
+  "titre": "9687Lettuce Rizal 03.jpg",
+  "auteur": "Judgefloro",
+  "licence": "CC0",
+  "lien": "https://commons.wikimedia.org/wiki/File:9687Lettuce_Rizal_03.jpg"
+ },
+ "hydro-nft.jpg": {
+  "titre": "Budidaya Tanaman Sayur Secara Hidroponik di Kebun SAP Garden Hidroponik, Indonesia.jpg",
+  "auteur": "Setiawanap",
+  "licence": "CC BY-SA 4.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Budidaya_Tanaman_Sayur_Secara_Hidroponik_di_Kebun_SAP_Garden_Hidroponik,_Indonesia.jpg"
+ },
+ "hydro-ph-metre.jpg": {
+  "titre": "2009-03-30 Red pH meter reads 4.96 KS1.jpg",
+  "auteur": "Ildar Sagdejev (Specious) – derivative work: Kreuzschnabel",
+  "licence": "CC BY-SA 3.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:2009-03-30_Red_pH_meter_reads_4.96_KS1.jpg"
+ },
+ "hydro-racines.jpg": {
+  "titre": "2009-03-30 Lettuce roots.jpg",
+  "auteur": "Ildar Sagdejev (Specious)",
+  "licence": "CC BY-SA 4.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:2009-03-30_Lettuce_roots.jpg"
+ },
+ "hydro-recolte.jpg": {
+  "titre": "20210302-PJK-FPAC-0184 TONED.jpg",
+  "auteur": "USDAgov",
+  "licence": "Public domain",
+  "lien": "https://commons.wikimedia.org/wiki/File:20210302-PJK-FPAC-0184_TONED.jpg"
+ },
+ "ph-engrais-champ.jpg": {
+  "titre": "Fertiliser field.JPG",
+  "auteur": "Cherubino",
+  "licence": "CC BY-SA 3.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Fertiliser_field.JPG"
+ },
  "pousse-sol.jpg": {
   "titre": "Seedling Portulaca or succulent green sprouts in garden soil.jpg",
   "auteur": "Gkm563",
   "licence": "CC0",
   "lien": "https://commons.wikimedia.org/wiki/File:Seedling_Portulaca_or_succulent_green_sprouts_in_garden_soil.jpg"
+ },
+ "_explication": {
+  "note": "Une entrée par photo de photos/ : titre Wikimedia, auteur, licence, lien. Les crédits vont dans la description YouTube (python3 moteur/photos.py credits ...)."
  }
 }

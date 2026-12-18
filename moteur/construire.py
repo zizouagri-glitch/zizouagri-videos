@@ -3,6 +3,7 @@
 Usage :
   python3 moteur/construire.py semaines/2026-12-24/semaine.py --planche   # images de contrôle seulement
   python3 moteur/construire.py semaines/2026-12-24/semaine.py             # vidéos finales dans videos/
+  python3 moteur/construire.py semaines/2026-12-24/semaine.py --seulement 09-nom   # une seule vidéo
 
 Le module de la semaine doit définir VIDEOS = {"NN-nom-de-fichier": scenes, ...}
 (scenes = résultat de video(...) de bibliotheque.py, SANS le paramètre en=).
@@ -22,7 +23,9 @@ def charger(path):
 def main():
     path = sys.argv[1]; planche = "--planche" in sys.argv
     sem = charger(path); dossier = os.path.dirname(os.path.abspath(path))
+    seul = sys.argv[sys.argv.index("--seulement") + 1] if "--seulement" in sys.argv else None
     for i, (nom, scenes) in enumerate(sem.VIDEOS.items()):
+        if seul and nom != seul: continue
         if planche:
             B.contact_sheet(scenes, os.path.join(dossier, f"planche-{nom}.png")); print("planche", nom); continue
         work = f"/tmp/rendu/{nom}"; shutil.rmtree(work, ignore_errors=True)
