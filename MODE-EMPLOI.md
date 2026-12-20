@@ -69,12 +69,18 @@ et le texte par-dessus (Python + cairo + ffmpeg). Les anciennes illustrations de
 7. Ajouter 7 entrées dans `calendrier.json` avec `"statut": "a_approuver"` : date, fichier, titre (< 100 caractères, finit par « #Shorts »),
    description (2 phrases + « Abonne-toi pour une astuce agricole chaque jour ! » + une ligne « EN: » qui résume en anglais + 5 à 8 mots-clics
    + à la fin les crédits photo affichés par `python3 moteur/photos.py credits <les 6 fichiers>`, obligatoires pour les licences CC BY), tags (ajouter « farming tips »). Ajouter les sujets à `sujets-publies.md`, et ajouter les 7 textes à la fin de `TEXTES-TIKTOK.md` (même format : date — titre, fichier, bloc « Texte »).
-7b. Récapitulatif (vidéo longue) : `python3 moteur/recap.py <date du 1er Short> <date du 7e Short> --planche`, REGARDER les images
-   de /tmp/recap/ (titres lisibles, pas coupés), puis sans `--planche`. Regarder une image extraite au milieu de la vidéo.
-   Ajouter une entrée au calendrier : date = le premier dimanche APRÈS le dernier Short de la semaine, `"heure": "12:00"`,
-   `"type": "recap"`, fichier `recap-<date>.mp4`, titre accrocheur SANS #Shorts (< 100 caractères), description = 1 phrase qui résume
-   + « Abonne-toi pour une astuce agricole chaque jour ! » + ligne « EN: » + les CHAPITRES affichés par recap.py (tels quels) + mots-clics,
-   `"statut": "a_approuver"`. Pas de texte TikTok pour le récap (trop long pour TikTok).
+7b. Récapitulatif (vidéo longue) — règle choisie par Ibrahima le 20 déc. 2026 : le récap d'un dimanche réunit TOUS les Shorts
+   publiés depuis le récap précédent jusqu'au samedi qui le précède (pas seulement les 7 Shorts créés ce lundi-là).
+   Le lundi, APRÈS avoir créé les 7 Shorts, faire le récap du dimanche qui vient (lundi + 6 jours) :
+   début = le lendemain du champ `"au"` de la dernière entrée `"type": "recap"` du calendrier ; fin = le samedi (lundi + 5 jours).
+   `python3 moteur/recap.py <début> <fin> --planche`, REGARDER les images de /tmp/recap/ (titres lisibles, pas coupés), puis sans `--planche`
+   (crée `videos/recap-<début>-au-<fin>.mp4`). Regarder une image extraite au milieu de la vidéo. Si le fichier dépasse 95 Mo
+   (limite de téléversement 100 Mo), le réencoder plus léger (ffmpeg, -crf 26 ou plus) sous le même nom.
+   S'il existe déjà une entrée recap pour ce dimanche, passer son statut à `"remplacee"` (elle ne sera pas publiée).
+   Ajouter une entrée : date = ce dimanche, `"heure": "12:00"`, `"type": "recap"`, `"du"`: début, `"au"`: fin,
+   fichier `recap-<début>-au-<fin>.mp4`, titre accrocheur SANS #Shorts (< 100 caractères, avec le vrai nombre d'astuces),
+   description = 1 phrase qui résume + « Abonne-toi pour une astuce agricole chaque jour ! » + ligne « EN: » + les CHAPITRES affichés
+   par recap.py (tels quels) + mots-clics + une ligne de crédits photo, `"statut": "a_approuver"`. Pas de texte TikTok pour le récap.
 8. `git add -A && git commit && git push` (avec `-c push.negotiate=true`).
 9. Envoyer à Ibrahima les 7 vidéos (SendUserFile) et le tableau date / titre / description, puis lui demander d'approuver.
 10. Quand Ibrahima répond oui (pour tout ou partie), passer les entrées approuvées à `"statut": "approuvee"`, pousser, et confirmer.

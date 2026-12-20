@@ -1,9 +1,9 @@
-"""Récapitulatif YouTube (vidéo longue, format paysage 1920x1080) : réunit les Shorts d'une période en une vidéo à chapitres.
+"""Récapitulatif YouTube (vidéo longue, format paysage 1920x1080) : réunit les Shorts d'une période (3 à 15 Shorts) en une vidéo à chapitres.
 
 Usage :
   python3 moteur/recap.py 2026-12-16 2026-12-23            # Shorts du calendrier entre ces deux dates (incluses)
   python3 moteur/recap.py 2026-12-16 2026-12-23 --planche  # images de contrôle seulement (dans /tmp/recap/)
-Crée videos/recap-<date début>.mp4 et affiche les chapitres à mettre dans la description YouTube.
+Crée videos/recap-<date début>-au-<date fin>.mp4 et affiche les chapitres à mettre dans la description YouTube.
 L'introduction et la fin ont une voix off française et leur texte en français + anglais.
 """
 import sys, os, json, subprocess, wave, math, shutil
@@ -14,7 +14,8 @@ import render as R
 
 W, H = 1920, 1080
 TMP = "/tmp/recap"
-NOMBRES = {2: "deux", 3: "trois", 4: "quatre", 5: "cinq", 6: "six", 7: "sept", 8: "huit", 9: "neuf", 10: "dix"}
+NOMBRES = {2: "deux", 3: "trois", 4: "quatre", 5: "cinq", 6: "six", 7: "sept", 8: "huit", 9: "neuf", 10: "dix",
+           11: "onze", 12: "douze", 13: "treize", 14: "quatorze", 15: "quinze"}
 
 def fond(c):
     c.set_source_rgb(*R.CREAM); c.paint()
@@ -98,7 +99,7 @@ def main():
     carte(f"{TMP}/intro.png", "Récap de la semaine", f"{n} astuces agricoles en quelques minutes",
           f"{n} farming tips in a few minutes", None)
     carte(f"{TMP}/fin.png", "Merci d'avoir regardé !", "Abonne-toi pour une astuce agricole chaque jour !",
-          "Subscribe for a farming tip every day!", "Une nouvelle astuce en Short chaque jour à 18 h")
+          "Subscribe for a farming tip every day!", "Une nouvelle astuce en Short chaque jour à 12 h")
     for i, t in enumerate(titres, 1): panneau(f"{TMP}/p{i}.png", i, n, t)
     if planche: print("planches dans", TMP); return
     segs, chap, t = [], [], 0.0
@@ -111,11 +112,11 @@ def main():
                         "-filter_complex", "[1:v]scale=608:1080,setsar=1[s];[0:v][s]overlay=1192:0:shortest=1,format=yuv420p[vv];[1:a]aresample=44100[a]",
                         "-map", "[vv]", "-map", "[a]", *ENC, out], check=True)
         segs.append(out); chap.append((t, titres[i - 1])); t += duree(out)
-    D = segment_carte(f"{TMP}/fin.png", "Merci d'avoir regardé ! Abonne-toi pour une astuce agricole chaque jour !", 6, f"{TMP}/s9.mp4", 2)
-    segs.append(f"{TMP}/s9.mp4"); chap.append((t, "Fin")); t += D
+    D = segment_carte(f"{TMP}/fin.png", "Merci d'avoir regardé ! Abonne-toi pour une astuce agricole chaque jour !", 6, f"{TMP}/sfin.mp4", 2)
+    segs.append(f"{TMP}/sfin.mp4"); chap.append((t, "Fin")); t += D
     with open(f"{TMP}/liste.txt", "w") as f:
         for s in segs: f.write(f"file '{s}'\n")
-    out = os.path.join(RACINE, "videos", f"recap-{d1}.mp4")
+    out = os.path.join(RACINE, "videos", f"recap-{d1}-au-{d2}.mp4")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", f"{TMP}/liste.txt",
                     "-c", "copy", "-movflags", "+faststart", out], check=True)
     print("vidéo", out, f"{t:.1f} s")
