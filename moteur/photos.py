@@ -13,6 +13,7 @@ Utilisation dans semaines/<date>/semaine.py :
         photos=["compost-epluchures.jpg", ... 6 fichiers : accroche, étapes 1 à 4, fin ...])}
 
 Les fichiers sont cherchés dans photos/ à la racine du dépôt (ou chemin absolu).
+Si le sujet n'est pas au centre : ("photo.jpg", 0.9) au lieu de "photo.jpg" (0 = cadrer à gauche, 1 = à droite).
 Un fichier .mp4/.mov (par ex. un clip filmé au téléphone) marche aussi : il est recadré en vertical.
 Chaque photo doit avoir sa ligne dans photos/credits.json (auteur, licence, lien) :
 `python3 moteur/photos.py credits <fichiers...>` affiche le texte des crédits à coller dans la description.
@@ -70,6 +71,7 @@ class _Clip:
 
 def fond(c, t, D, nom, sens=1, cadre=0.5):
     """Photo (zoom lent avant/arrière selon `sens`) ou clip en plein écran + dégradés pour lire le texte."""
+    if isinstance(nom, tuple): nom, cadre = nom   # ("photo.jpg", 0.9) : cadrage horizontal, 0 = gauche, 1 = droite
     if nom.lower().endswith((".mp4", ".mov", ".m4v")):
         if nom not in _cache: _cache[nom] = _Clip(nom)
         c.set_source_surface(_cache[nom].image(t), 0, 0); c.paint()
@@ -129,7 +131,7 @@ def video_photo(lbl, hook, steps, cta, photos):
     """Même découpage que video() (accroche 4,5 s, 4 étapes de 7 s, fin 5 s), mais sur photos.
     hook = (ligne1, grand, bandeau) ou (ligne1, grand, bandeau, ligne2) ; steps = [(grand, petit)] x4 ; cta = (l1, l2) ; photos = 6 noms de fichiers."""
     assert len(photos) == len(steps) + 2, "il faut une photo pour l'accroche, une par étape et une pour la fin"
-    for ph in photos:
+    for ph in [x[0] if isinstance(x, tuple) else x for x in photos]:
         if not os.path.exists(_chemin(ph)): print("ATTENTION photo introuvable :", ph)
     sc = [("h", photo_hook(lbl, photos[0], *hook), 4.5)]
     for i, (g, p) in enumerate(steps):
@@ -149,9 +151,11 @@ def credits(noms):
     return "Photos : Wikimedia Commons\n" + "\n".join("- " + l for l in lignes) if lignes else ""
 
 # ---------- Wikimedia Commons (recherche et téléchargement) ----------
-UA = {"User-Agent": "agri-video-builder/1.0 (educational shorts; python-urllib)"}
+UA = {"User-Agent": "ZizouAgriVideos/1.0 (https://github.com/zizouagri-glitch/zizouagri-videos; educational shorts) python-urllib"}
 
-def _get(url):
+class TropLong(Exception): pass
+
+def _get(url, max_attente=None):
     """Télécharge en respectant la limite de débit de Wikimedia (attend sur 429 et « trop occupé »)."""
     import urllib.request, urllib.error, time
     for _ in range(15):
@@ -159,7 +163,9 @@ def _get(url):
             d = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=120).read()
         except urllib.error.HTTPError as e:
             if e.code != 429: raise
-            w = int(e.headers.get("retry-after", 30)); print(f"(Wikimedia : attente {w} s)", file=sys.stderr); time.sleep(w + 2); continue
+            w = int(e.headers.get("retry-after", 30))
+            if max_attente and w > max_attente: raise TropLong(w)
+            print(f"(Wikimedia : attente {w} s)", file=sys.stderr); time.sleep(w + 2); continue
         if url.startswith("https://commons.wikimedia.org/w/api.php"):
             j = json.loads(d)
             if "error" in j: print("(Wikimedia occupé, nouvel essai)", file=sys.stderr); time.sleep(20); continue
@@ -210,8 +216,13 @@ def telecharger(nom, titre):
     lic = g("LicenseShortName") or ""
     if not re.match(r"(CC0|Public domain|CC BY(-SA)? [0-9.]+|PD)", lic, re.I): raise SystemExit(f"licence non acceptée : {lic}")
     u = ii["url"].split("?")[0]
-    if ii["width"] > 1920: u = u.replace("/commons/", "/commons/thumb/", 1) + "/1920px-" + u.rsplit("/", 1)[1]   # tailles standard seulement
-    im = Image.open(io.BytesIO(_get(u))).convert("RGB"); im.thumbnail((2560, 2560))
+    vignette = lambda t: u.replace("/commons/", "/commons/thumb/", 1) + f"/{t}px-" + u.rsplit("/", 1)[1]   # tailles standard seulement
+    try: brut = _get(vignette(1920) if ii["width"] > 1920 else u, max_attente=120)
+    except TropLong:
+        t = next((t for t in (1280, 960, 500) if t < ii["width"]), None)
+        if not t: raise SystemExit("photo bloquée, réessayer plus tard")
+        print(f"(grande taille bloquée, essai en {t} px)", file=sys.stderr); brut = _get(vignette(t))
+    im = Image.open(io.BytesIO(brut)).convert("RGB"); im.thumbnail((2560, 2560))
     os.makedirs(DOSSIER, exist_ok=True); im.save(os.path.join(DOSSIER, nom), quality=85)
     fc = os.path.join(DOSSIER, "credits.json"); cr = json.load(open(fc, encoding="utf-8")) if os.path.exists(fc) else {}
     strip = lambda x: html.unescape(re.sub("<[^>]+>", "", x or "")).strip()

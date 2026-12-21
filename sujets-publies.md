@@ -12,6 +12,10 @@ Thèmes à privilégier (choix d'Ibrahima) : serre et culture en hiver, ravageur
 | 06 | 2026-12-21 | Engrais N-P-K | sols / fertilisation |
 | 07 | 2026-12-22 | Le piège jaune | ravageurs |
 | 08 | 2026-12-23 | Le compost | jardinage maison |
-
-**En préparation (21 déc. 2026) :** les 7 sujets suivants (09 à 15) ont déjà leurs textes, voix et sous-titres dans `semaines/2026-12-24/` ;
-il manque seulement les photos et les MP4. Lire `semaines/2026-12-24/A-FAIRE.md` avant de choisir de nouveaux sujets.
+| 09 | 2026-12-24 | Micro-pousses en hiver | jardinage maison / hiver |
+| 10 | 2026-12-25 | La coccinelle contre les pucerons | lutte biologique |
+| 11 | 2026-12-26 | Les vers de terre | sols |
+| 12 | 2026-12-27 | Pailler les fraisiers pour l'hiver | petits fruits |
+| 13 | 2026-12-28 | Acarien prédateur contre tétranyque | serre / lutte biologique |
+| 14 | 2026-12-29 | Bleuets et sol acide | petits fruits / sols |
+| 15 | 2026-12-30 | Lumière en serre l'hiver | serre |

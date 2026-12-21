@@ -1,7 +1,5 @@
 # Semaine du 24 au 30 déc. 2026 (Shorts 09 à 15).
-# ÉTAT AU 21 DÉC. 2026 : textes, voix et sous-titres prêts et vérifiés ; PHOTOS À TÉLÉCHARGER.
-# (Wikimedia Commons était bloqué par les réglages réseau de la session : voir A-FAIRE.md dans ce dossier.)
-# Les noms de fichiers photo ci-dessous sont ceux à donner à `python3 moteur/photos.py telecharger <nom> "<titre Commons>"`.
+# Photos : Wikimedia Commons (crédits dans photos/credits.json).
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "moteur"))
 from photos import video_photo
@@ -22,7 +20,7 @@ VIDEOS = {
      ("Offre-lui des fleurs", "Le pollen et le nectar la nourrissent quand les pucerons manquent"),
      ("Attention aux insecticides", "Plusieurs produits tuent aussi les coccinelles")],
     ("Protège les coccinelles,", "elles protègent tes plantes !"),
-    ["cocci-accroche.jpg", "cocci-pucerons.jpg", "cocci-larve.jpg", "cocci-fleur.jpg", "cocci-feuille.jpg", "cocci-fin.jpg"]),
+    ["cocci-accroche.jpg", "cocci-pucerons.jpg", "cocci-larve.jpg", "cocci-fleur.jpg", "cocci-feuille.jpg", ("cocci-fin.jpg", 0.75)]),
  "11-vers-de-terre": video_photo("LES VERS DE TERRE",
     ("Ils labourent ton sol…", "gratuitement !", "Merci, les vers de terre."),
     [("Ils creusent des galeries", "L'eau de pluie entre plus vite dans le sol"),
@@ -38,7 +36,7 @@ VIDEOS = {
      ("Paille à la fin de l'automne", "Après quelques gels légers, une fois les plants endormis"),
      ("Retire-la au printemps", "Dès les nouvelles feuilles ; laisse-en environ un quart")],
     ("Bien au chaud l'hiver,", "plein de fraises l'été !"),
-    ["fraise-accroche.jpg", "fraise-gel.jpg", "fraise-plant.jpg", "fraise-paille.jpg", "fraise-printemps.jpg", "fraise-fin.jpg"]),
+    ["fraise-accroche.jpg", "fraise-gel.jpg", "fraise-plant.jpg", ("fraise-paille.jpg", 1.0), "fraise-printemps.jpg", "fraise-fin.jpg"]),
  "13-acarien-predateur": video_photo("ACARIENS EN SERRE",
     ("Des points jaunes sur tes feuilles ?", "Un acarien, peut-être !", "Son ennemi est un autre acarien."),
     [("Regarde sous les feuilles", "Le tétranyque mesure 0,5 mm ; il tisse parfois des toiles"),

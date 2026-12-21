@@ -1,4 +1,115 @@
 {
+ "_explication": {
+  "note": "Une entrée par photo de photos/ : titre Wikimedia, auteur, licence, lien. Les crédits vont dans la description YouTube (python3 moteur/photos.py credits ...)."
+ },
+ "acarien-accroche.jpg": {
+  "titre": "Cucumis sativus and Tetranychus urticae, komkommer met bonenspintmijt.jpg",
+  "auteur": "Rasbak",
+  "licence": "CC BY-SA 3.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Cucumis_sativus_and_Tetranychus_urticae,_komkommer_met_bonenspintmijt.jpg"
+ },
+ "acarien-degats.jpg": {
+  "titre": "Stokboon bonenspintmijt Phaseolus vulgaris with Tetranychus urticae.jpg",
+  "auteur": "Rasbak",
+  "licence": "CC BY-SA 3.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Stokboon_bonenspintmijt_Phaseolus_vulgaris_with_Tetranychus_urticae.jpg"
+ },
+ "acarien-fin.jpg": {
+  "titre": "AgroFidanishtja Havolli cucumber plants.jpg",
+  "auteur": "AgroFidanishtjaHavolli",
+  "licence": "CC BY-SA 4.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:AgroFidanishtja_Havolli_cucumber_plants.jpg"
+ },
+ "acarien-persimilis.jpg": {
+  "titre": "Phytoseiulus persimilis.jpg",
+  "auteur": "Attelabus",
+  "licence": "CC BY-SA 4.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Phytoseiulus_persimilis.jpg"
+ },
+ "acarien-serre.jpg": {
+  "titre": "Greenhouse interior.jpg",
+  "auteur": "Tiia Monto",
+  "licence": "CC BY-SA 3.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Greenhouse_interior.jpg"
+ },
+ "acarien-tetranyque.jpg": {
+  "titre": "CSIRO ScienceImage 23 Adult and Egg Two Spotted Spider Mites.jpg",
+  "auteur": "division, CSIRO",
+  "licence": "CC BY 3.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_23_Adult_and_Egg_Two_Spotted_Spider_Mites.jpg"
+ },
+ "bleuet-accroche.jpg": {
+  "titre": "Borówka amerykańska - 2025.07.24.jpg",
+  "auteur": "Aw58",
+  "licence": "CC BY 4.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Bor%C3%B3wka_ameryka%C5%84ska_-_2025.07.24.jpg"
+ },
+ "bleuet-feuilles.jpg": {
+  "titre": "2013-08-25 14 02 03 Closeup of blueberries along the shore of Spring Lake at 88 Lake Road in Berlin, New York.jpg",
+  "auteur": "Famartin",
+  "licence": "CC BY-SA 3.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:2013-08-25_14_02_03_Closeup_of_blueberries_along_the_shore_of_Spring_Lake_at_88_Lake_Road_in_Berlin,_New_York.jpg"
+ },
+ "bleuet-fin.jpg": {
+  "titre": "Borówka amerykańska - 2025.08.08.jpg",
+  "auteur": "Aw58",
+  "licence": "CC BY 4.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Bor%C3%B3wka_ameryka%C5%84ska_-_2025.08.08.jpg"
+ },
+ "bleuet-fleurs.jpg": {
+  "titre": "Blueberry bush 2021a.jpg",
+  "auteur": "Antony-22",
+  "licence": "CC BY-SA 4.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Blueberry_bush_2021a.jpg"
+ },
+ "bleuet-paillis.jpg": {
+  "titre": "Spreading straw on blueberries.jpg",
+  "auteur": "Dennis G. Jarvis",
+  "licence": "CC BY-SA 2.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Spreading_straw_on_blueberries.jpg"
+ },
+ "bleuet-plantation.jpg": {
+  "titre": "20110829-FSA-XX-0031 - Flickr - USDAgov.jpg",
+  "auteur": "U.S. Department of Agriculture",
+  "licence": "Public domain",
+  "lien": "https://commons.wikimedia.org/wiki/File:20110829-FSA-XX-0031_-_Flickr_-_USDAgov.jpg"
+ },
+ "cocci-accroche.jpg": {
+  "titre": "Ladybug aphids.JPG",
+  "auteur": "Greyson Orlando",
+  "licence": "CC BY-SA 3.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Ladybug_aphids.JPG"
+ },
+ "cocci-feuille.jpg": {
+  "titre": "Seven Spotted-Ladybug - Coccinella septempunctata.jpg",
+  "auteur": "Zeynel Cebeci",
+  "licence": "CC BY-SA 4.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Seven_Spotted-Ladybug_-_Coccinella_septempunctata.jpg"
+ },
+ "cocci-fin.jpg": {
+  "titre": "Coccinella septempunctata Ladybird PiotrCzekala 01.jpg",
+  "auteur": "Piotr T. Czekala",
+  "licence": "CC BY-SA 4.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Coccinella_septempunctata_Ladybird_PiotrCzekala_01.jpg"
+ },
+ "cocci-fleur.jpg": {
+  "titre": "Coccinella septempunctata (a 7-spot nectaring on Sloe blossom) - Flickr - S. Rae.jpg",
+  "auteur": "S. Rae from Scotland, UK",
+  "licence": "CC BY 2.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Coccinella_septempunctata_(a_7-spot_nectaring_on_Sloe_blossom)_-_Flickr_-_S._Rae.jpg"
+ },
+ "cocci-larve.jpg": {
+  "titre": "Coccinella septempunctata (7-spot ladybird) - larva - Flickr - S. Rae.jpg",
+  "auteur": "S. Rae from Scotland, UK",
+  "licence": "CC BY 2.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Coccinella_septempunctata_(7-spot_ladybird)_-_larva_-_Flickr_-_S._Rae.jpg"
+ },
+ "cocci-pucerons.jpg": {
+  "titre": "Coccinella septempunctata SERC 06-02-16 (27363991161).jpg",
+  "auteur": "Smithsonian Environmental Research Center",
+  "licence": "CC BY 2.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Coccinella_septempunctata_SERC_06-02-16_(27363991161).jpg"
+ },
  "compost-bac-vert-brun.jpg": {
   "titre": "Copped Hall kitchen walled garden, compost bin, Essex, England 2.jpg",
   "auteur": "Acabashi",
@@ -65,6 +176,42 @@
   "licence": "CC BY-SA 4.0",
   "lien": "https://commons.wikimedia.org/wiki/File:Hairy_vetch_cover_crop.jpg"
  },
+ "fraise-accroche.jpg": {
+  "titre": "Fraisiers de Wépion au Jardin des petits fruits.jpg",
+  "auteur": "Huysentruyt Aurélien",
+  "licence": "CC BY-SA 4.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Fraisiers_de_W%C3%A9pion_au_Jardin_des_petits_fruits.jpg"
+ },
+ "fraise-fin.jpg": {
+  "titre": "Virginia Beach - Strawberry farm.jpg",
+  "auteur": "Accidental Nomad",
+  "licence": "CC BY 2.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Virginia_Beach_-_Strawberry_farm.jpg"
+ },
+ "fraise-gel.jpg": {
+  "titre": "Lutkówka - winter 2021 (2).jpg",
+  "auteur": "Radosław Botev",
+  "licence": "CC BY 3.0 pl",
+  "lien": "https://commons.wikimedia.org/wiki/File:Lutk%C3%B3wka_-_winter_2021_(2).jpg"
+ },
+ "fraise-paille.jpg": {
+  "titre": "Example of diversity with the gardening activities - Exemple de diversité avec les activités de agriculturales (3267095310).jpg",
+  "auteur": "SuSanA Secretariat",
+  "licence": "CC BY 2.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Example_of_diversity_with_the_gardening_activities_-_Exemple_de_diversit%C3%A9_avec_les_activit%C3%A9s_de_agriculturales_(3267095310).jpg"
+ },
+ "fraise-plant.jpg": {
+  "titre": "Aardbei plant (Fragaria × ananassa).jpg",
+  "auteur": "Rasbak",
+  "licence": "CC BY-SA 3.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Aardbei_plant_(Fragaria_%C3%97_ananassa).jpg"
+ },
+ "fraise-printemps.jpg": {
+  "titre": "Bloem van een tuinaardbei (Fragaria ×ananassa), 026-04-2026. (d.j.b.) 01.jpg",
+  "auteur": "Dominicus Johannes Bergsma.",
+  "licence": "CC BY-SA 4.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Bloem_van_een_tuinaardbei_(Fragaria_%C3%97ananassa),_026-04-2026._(d.j.b.)_01.jpg"
+ },
  "hydro-accroche.jpg": {
   "titre": "Coltura idroponica.jpg",
   "auteur": "Beatrice Rescazzi",
@@ -100,6 +247,78 @@
   "auteur": "USDAgov",
   "licence": "Public domain",
   "lien": "https://commons.wikimedia.org/wiki/File:20210302-PJK-FPAC-0184_TONED.jpg"
+ },
+ "lum-accroche.jpg": {
+  "titre": "Raflýst gróðurhús í Reykholti.jpg",
+  "auteur": "Salvör Gissurardóttir",
+  "licence": "Public domain",
+  "lien": "https://commons.wikimedia.org/wiki/File:Rafl%C3%BDst_gr%C3%B3%C3%B0urh%C3%BAs_%C3%AD_Reykholti.jpg"
+ },
+ "lum-del.jpg": {
+  "titre": "IFarm.fi Vertical farm Finland.jpg",
+  "auteur": "ifarm.fi",
+  "licence": "CC BY-SA 4.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:IFarm.fi_Vertical_farm_Finland.jpg"
+ },
+ "lum-fin.jpg": {
+  "titre": "Tomatoes close-up.jpg",
+  "auteur": "Corey Burger from Victoria, Canada",
+  "licence": "CC BY-SA 2.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Tomatoes_close-up.jpg"
+ },
+ "lum-lampes.jpg": {
+  "titre": "Tomaat onder groeilicht op steenwolmat.jpg",
+  "auteur": "",
+  "licence": "CC BY-SA 3.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Tomaat_onder_groeilicht_op_steenwolmat.jpg"
+ },
+ "lum-serre-hiver.jpg": {
+  "titre": "Greenhouses (3285417473).jpg",
+  "auteur": "Andrea_44 from Leamington, Ontario , Canada",
+  "licence": "CC BY 2.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Greenhouses_(3285417473).jpg"
+ },
+ "lum-tomates.jpg": {
+  "titre": "Solanum lycopersicum in aquaponics at the NC Greenhouse Nursery.jpg",
+  "auteur": "Gogerr",
+  "licence": "CC BY-SA 4.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Solanum_lycopersicum_in_aquaponics_at_the_NC_Greenhouse_Nursery.jpg"
+ },
+ "micro-accroche.jpg": {
+  "titre": "Микрозелень редьки Дайкон.jpg",
+  "auteur": "Pannet",
+  "licence": "CC BY-SA 4.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BA%D1%80%D0%BE%D0%B7%D0%B5%D0%BB%D0%B5%D0%BD%D1%8C_%D1%80%D0%B5%D0%B4%D1%8C%D0%BA%D0%B8_%D0%94%D0%B0%D0%B9%D0%BA%D0%BE%D0%BD.jpg"
+ },
+ "micro-bac.jpg": {
+  "titre": "Sunflower microgreens 01.jpg",
+  "auteur": "Pannet",
+  "licence": "CC BY 4.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Sunflower_microgreens_01.jpg"
+ },
+ "micro-fin.jpg": {
+  "titre": "Growshop Zahradnictvi Olomouc Microgreens.jpg",
+  "auteur": "Growshop-Zahradnictvi Olomouc",
+  "licence": "CC BY-SA 4.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Growshop_Zahradnictvi_Olomouc_Microgreens.jpg"
+ },
+ "micro-lampe.jpg": {
+  "titre": "Microgreens .jpg",
+  "auteur": "Idéalités",
+  "licence": "CC BY-SA 4.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Microgreens_.jpg"
+ },
+ "micro-recolte.jpg": {
+  "titre": "11 microgreens.jpg",
+  "auteur": "Stacy Spensley",
+  "licence": "CC BY 2.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:11_microgreens.jpg"
+ },
+ "micro-semis.jpg": {
+  "titre": "Microgreen growing 2 weeks.jpg",
+  "auteur": "Zenyrgarden",
+  "licence": "CC BY-SA 4.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Microgreen_growing_2_weeks.jpg"
  },
  "npk-ble.jpg": {
   "titre": "Barley cover crop in field.jpg",
@@ -203,7 +422,40 @@
   "licence": "CC0",
   "lien": "https://commons.wikimedia.org/wiki/File:Seedling_Portulaca_or_succulent_green_sprouts_in_garden_soil.jpg"
  },
- "_explication": {
-  "note": "Une entrée par photo de photos/ : titre Wikimedia, auteur, licence, lien. Les crédits vont dans la description YouTube (python3 moteur/photos.py credits ...)."
+ "vers-accroche.jpg": {
+  "titre": "Lumbricus terrestris (26559560801).jpg",
+  "auteur": "Donald Hobern from Copenhagen, Denmark",
+  "licence": "CC BY 2.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Lumbricus_terrestris_(26559560801).jpg"
+ },
+ "vers-fin.jpg": {
+  "titre": "Lumbricidae sp. 10.2026 01.jpg",
+  "auteur": "DidierFy",
+  "licence": "CC BY-SA 4.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Lumbricidae_sp._10.2026_01.jpg"
+ },
+ "vers-galerie.jpg": {
+  "titre": "Earthworm (Lumbricus terrestris) burrow entrance and leaf plug, Chapeltoun, Scotland.JPG",
+  "auteur": "Rosser1954",
+  "licence": "CC BY-SA 4.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Earthworm_(Lumbricus_terrestris)_burrow_entrance_and_leaf_plug,_Chapeltoun,_Scotland.JPG"
+ },
+ "vers-residus.jpg": {
+  "titre": "Earthworm dives.jpg",
+  "auteur": "s shepherd  schizoform on flickr",
+  "licence": "CC BY 2.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Earthworm_dives.jpg"
+ },
+ "vers-semis-direct.jpg": {
+  "titre": "Soja en Siembra Directa sobre rastrojo de Soja.jpg",
+  "auteur": "Maggilautaro",
+  "licence": "CC BY 3.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Soja_en_Siembra_Directa_sobre_rastrojo_de_Soja.jpg"
+ },
+ "vers-turricules.jpg": {
+  "titre": "Turricule de ver de terre.jpg",
+  "auteur": "DEFI-Écologique",
+  "licence": "CC BY-SA 4.0",
+  "lien": "https://commons.wikimedia.org/wiki/File:Turricule_de_ver_de_terre.jpg"
  }
 }

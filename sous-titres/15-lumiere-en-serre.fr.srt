@@ -1,0 +1,68 @@
+1
+00:00:00,250 --> 00:00:01,508
+Des tomates en janvier ?
+
+2
+00:00:01,508 --> 00:00:04,001
+Oui, mais il leur faut de la lumière !
+
+3
+00:00:04,750 --> 00:00:05,881
+De novembre à février,
+
+4
+00:00:05,881 --> 00:00:07,834
+le soleil donne souvent moins du tiers
+
+5
+00:00:07,834 --> 00:00:10,184
+de la lumière dont elles ont besoin.
+
+6
+00:00:11,750 --> 00:00:13,518
+Les serres ajoutent des lampes,
+
+7
+00:00:13,518 --> 00:00:15,458
+souvent de 8 à 16 heures par jour,
+
+8
+00:00:15,458 --> 00:00:16,871
+selon le soleil.
+
+9
+00:00:18,750 --> 00:00:20,317
+Les lampes DEL consomment
+
+10
+00:00:20,317 --> 00:00:22,071
+jusqu'à 50 % moins d'énergie
+
+11
+00:00:22,071 --> 00:00:24,138
+que les lampes au sodium.
+
+12
+00:00:25,750 --> 00:00:27,015
+Mais pas trop longtemps :
+
+13
+00:00:27,015 --> 00:00:28,432
+plus de 17 heures de lumière
+
+14
+00:00:28,432 --> 00:00:30,348
+abîment souvent les tomates.
+
+15
+00:00:32,750 --> 00:00:35,046
+La bonne lumière, des légumes tout l'hiver !
+
+16
+00:00:35,046 --> 00:00:36,872
+Abonne-toi pour une astuce agricole
+
+17
+00:00:36,872 --> 00:00:37,450
+chaque jour !
+

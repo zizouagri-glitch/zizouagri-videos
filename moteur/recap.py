@@ -99,7 +99,7 @@ def main():
     carte(f"{TMP}/intro.png", "Récap de la semaine", f"{n} astuces agricoles en quelques minutes",
           f"{n} farming tips in a few minutes", None)
     carte(f"{TMP}/fin.png", "Merci d'avoir regardé !", "Abonne-toi pour une astuce agricole chaque jour !",
-          "Subscribe for a farming tip every day!", "Une nouvelle astuce en Short chaque jour à 12 h")
+          "Subscribe for a farming tip every day!", f"Une nouvelle astuce en Short chaque jour à {int(cal.get('heure_sortie', '18:00')[:2])} h")
     for i, t in enumerate(titres, 1): panneau(f"{TMP}/p{i}.png", i, n, t)
     if planche: print("planches dans", TMP); return
     segs, chap, t = [], [], 0.0

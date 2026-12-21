@@ -97,3 +97,87 @@ EN: Turn food scraps into free fertilizer: compost in 4 steps.
 
 #compost #zerodechet #jardinage #agriculture #fertilite #astuceagricole
 ```
+
+## 2026-12-24 — Des micro-pousses fraîches en plein hiver
+Fichier : `videos/09-micro-pousses.mp4`
+
+Texte :
+```
+Du vert frais sur ton comptoir en plein hiver ? Fais pousser tes micro-pousses en 1 à 3 semaines. 🌱❄️ Abonne-toi pour une astuce agricole chaque jour !
+
+EN: Grow fresh microgreens on your counter in winter, ready in 1 to 3 weeks.
+
+#micropousses #jardinage #hiver #potagerinterieur #agriculture #astuceagricole
+```
+
+## 2026-12-25 — La coccinelle, terreur des pucerons
+Fichier : `videos/10-coccinelle.mp4`
+
+Texte :
+```
+Une coccinelle adulte peut manger jusqu'à 50 pucerons par jour. Apprends à reconnaître sa larve et à la garder au jardin. 🐞 Abonne-toi pour une astuce agricole chaque jour !
+
+EN: An adult lady beetle can eat up to 50 aphids a day. Learn to spot its larva and keep it in your garden.
+
+#coccinelle #pucerons #luttebiologique #jardinage #agriculture #astuceagricole
+```
+
+## 2026-12-26 — Les vers de terre travaillent ton sol gratuitement
+Fichier : `videos/11-vers-de-terre.mp4`
+
+Texte :
+```
+Galeries, engrais naturel, eau qui entre mieux : les vers de terre sont de précieux alliés. Voici comment les garder. 🪱 Abonne-toi pour une astuce agricole chaque jour !
+
+EN: Earthworms help water soak in and enrich your soil. Here is how to keep them.
+
+#versdeterre #sol #santedessols #semisdirect #agriculture #astuceagricole
+```
+
+## 2026-12-27 — Protège tes fraisiers du froid avec de la paille
+Fichier : `videos/12-fraisiers-en-hiver.mp4`
+
+Texte :
+```
+Tes fraises de juin se protègent dès l'automne. Quand mettre la paille, et quand la retirer ? 🍓❄️ Abonne-toi pour une astuce agricole chaque jour !
+
+EN: When to cover strawberry plants with straw for winter, and when to remove it.
+
+#fraises #fraisiers #petitsfruits #hiver #jardinage #astuceagricole
+```
+
+## 2026-12-28 — Un acarien contre un acarien : la serre se défend
+Fichier : `videos/13-acarien-predateur.mp4`
+
+Texte :
+```
+Des points jaunes sur les feuilles ? C'est peut-être le tétranyque, et son ennemi est un autre acarien. 🕷️🌿 Abonne-toi pour une astuce agricole chaque jour !
+
+EN: Yellow dots on your leaves may be spider mites. A predatory mite can fight them in the greenhouse.
+
+#luttebiologique #tetranyque #serre #ravageurs #agriculture #astuceagricole
+```
+
+## 2026-12-29 — Pourquoi tes bleuets poussent mal
+Fichier : `videos/14-bleuets-sol-acide.mp4`
+
+Texte :
+```
+Les bleuets veulent un sol bien acide, avec un pH de 4,5 à 5. Voici comment préparer leur terrain. 🫐 Abonne-toi pour une astuce agricole chaque jour !
+
+EN: Blueberries need acidic soil, with a pH of 4.5 to 5. Here is how to prepare it.
+
+#bleuets #petitsfruits #phdusol #jardinage #agriculture #astuceagricole
+```
+
+## 2026-12-30 — Des tomates en janvier : le secret des serres
+Fichier : `videos/15-lumiere-en-serre.mp4`
+
+Texte :
+```
+L'hiver, le soleil ne suffit pas aux tomates de serre. Voici comment les lampes prennent le relais. 🍅💡 Abonne-toi pour une astuce agricole chaque jour !
+
+EN: In winter, greenhouse tomatoes need more light than the sun gives. Here is how lamps help.
+
+#serre #tomates #eclairageDEL #hiver #agriculture #astuceagricole
+```
