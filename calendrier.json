@@ -162,7 +162,7 @@
         "astuce agricole",
         "farming tips"
       ],
-      "statut": "a_approuver",
+      "statut": "approuvee",
       "youtube_id": null
     },
     {
@@ -180,7 +180,7 @@
         "astuce agricole",
         "farming tips"
       ],
-      "statut": "a_approuver",
+      "statut": "approuvee",
       "youtube_id": null
     },
     {
@@ -198,7 +198,7 @@
         "astuce agricole",
         "farming tips"
       ],
-      "statut": "a_approuver",
+      "statut": "approuvee",
       "youtube_id": null
     },
     {
@@ -217,7 +217,7 @@
         "astuce agricole",
         "farming tips"
       ],
-      "statut": "a_approuver",
+      "statut": "approuvee",
       "youtube_id": null
     },
     {
@@ -236,7 +236,7 @@
         "astuce agricole",
         "farming tips"
       ],
-      "statut": "a_approuver",
+      "statut": "approuvee",
       "youtube_id": null
     },
     {
@@ -254,7 +254,7 @@
         "astuce agricole",
         "farming tips"
       ],
-      "statut": "a_approuver",
+      "statut": "approuvee",
       "youtube_id": null
     },
     {
@@ -272,7 +272,7 @@
         "astuce agricole",
         "farming tips"
       ],
-      "statut": "a_approuver",
+      "statut": "approuvee",
       "youtube_id": null
     },
     {
@@ -296,7 +296,7 @@
         "hydroponie",
         "farming tips"
       ],
-      "statut": "approuvee",
+      "statut": "remplacee",
       "youtube_id": null
     },
     {
@@ -320,7 +320,7 @@
         "vers de terre",
         "farming tips"
       ],
-      "statut": "a_approuver",
+      "statut": "approuvee",
       "youtube_id": null
     }
   ]
