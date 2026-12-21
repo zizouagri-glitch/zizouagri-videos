@@ -1,6 +1,6 @@
 # Textes à coller dans TikTok
 
-Pour chaque vidéo : copier le bloc « Texte », le coller dans TikTok Studio, puis programmer à la date indiquée (18 h).
+Pour chaque vidéo : copier le bloc « Texte », le coller dans TikTok Studio, puis programmer à la date indiquée : à 12 h, sauf du 24 décembre 2026 au 3 janvier 2027 : à 8 h.
 Les vidéos sont dans le dossier `videos/` (bouton « Download raw file » sur GitHub). Depuis le 16 décembre, elles ont une voix off
 française et des sous-titres français + anglais déjà incrustés : inutile d'activer les sous-titres automatiques de TikTok.
 

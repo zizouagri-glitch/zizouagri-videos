@@ -1,6 +1,15 @@
 {
-  "_explication": "Calendrier de publication YouTube de ZizouAgri. statut : a_approuver (créée, en attente de l'accord d'Ibrahima) -> approuvee (Ibrahima a dit oui; la tâche quotidienne peut la téléverser) -> programmee (téléversée sur YouTube, sortie à 18 h heure de Toronto). Ne jamais téléverser une entrée qui n'est pas 'approuvee'. Champ optionnel 'type' : 'short' (par défaut, Short vertical) ou 'recap' (vidéo longue du dimanche qui réunit les Shorts de la semaine, créée par moteur/recap.py). Champ optionnel 'heure' : heure de sortie si différente de heure_sortie. Il peut y avoir plusieurs entrées le même jour. Statut 'remplacee' : entrée remplacée par une autre, jamais publiée. Les entrées recap ont 'du' et 'au' : les dates des Shorts qu'elles réunissent (règle du 20 déc. 2026 : le récap du dimanche réunit tous les Shorts depuis le récap précédent jusqu'au samedi).",
-  "heure_sortie": "18:00",
+  "_explication": "Calendrier de publication YouTube de ZizouAgri. statut : a_approuver (créée, en attente de l'accord d'Ibrahima) -> approuvee (Ibrahima a dit oui; la tâche quotidienne peut la téléverser) -> programmee (téléversée sur YouTube, sortie à l'heure du champ 'heure', sinon heure_sortie, heure de Toronto). Ne jamais téléverser une entrée qui n'est pas 'approuvee'. Champ optionnel 'type' : 'short' (par défaut, Short vertical) ou 'recap' (vidéo longue du dimanche qui réunit les Shorts de la semaine, créée par moteur/recap.py). Champ optionnel 'heure' : heure de sortie si différente de heure_sortie. Il peut y avoir plusieurs entrées le même jour. Statut 'remplacee' : entrée remplacée par une autre, jamais publiée. Les entrées recap ont 'du' et 'au' : les dates des Shorts qu'elles réunissent (règle du 20 déc. 2026 : le récap du dimanche réunit tous les Shorts depuis le récap précédent jusqu'au samedi).",
+  "heure_sortie": "12:00",
+  "heure_recap": "08:00",
+  "periodes_speciales": [
+    {
+      "du": "2026-12-24",
+      "au": "2027-01-03",
+      "heure": "08:00",
+      "note": "Fêtes : toutes les publications (Shorts et récaps) à 8 h (demande d'Ibrahima, 21 déc. 2026). Mettre \"heure\": \"08:00\" sur chaque entrée de ces dates."
+    }
+  ],
   "fuseau": "America/Toronto",
   "compte_youtube_windsor": "212837",
   "url_base": "https://raw.githubusercontent.com/zizouagri-glitch/zizouagri-videos/main/videos/",
@@ -140,6 +149,7 @@
     },
     {
       "date": "2026-12-24",
+      "heure": "08:00",
       "fichier": "09-micro-pousses.mp4",
       "titre": "Des micro-pousses fraîches en plein hiver #Shorts",
       "description": "Du vert frais sur ton comptoir en plein hiver ? Fais pousser tes micro-pousses en 1 à 3 semaines. 🌱❄️ Abonne-toi pour une astuce agricole chaque jour !\n\nEN: Grow fresh microgreens on your counter in winter, ready in 1 to 3 weeks.\n\n#micropousses #jardinage #hiver #potagerinterieur #agriculture #astuceagricole\n\nPhotos : Wikimedia Commons\n- Pannet, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BA%D1%80%D0%BE%D0%B7%D0%B5%D0%BB%D0%B5%D0%BD%D1%8C_%D1%80%D0%B5%D0%B4%D1%8C%D0%BA%D0%B8_%D0%94%D0%B0%D0%B9%D0%BA%D0%BE%D0%BD.jpg\n- Pannet, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Sunflower_microgreens_01.jpg\n- Zenyrgarden, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Microgreen_growing_2_weeks.jpg\n- Idéalités, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Microgreens_.jpg\n- Stacy Spensley, CC BY 2.0, https://commons.wikimedia.org/wiki/File:11_microgreens.jpg\n- Growshop-Zahradnictvi Olomouc, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Growshop_Zahradnictvi_Olomouc_Microgreens.jpg",
@@ -157,6 +167,7 @@
     },
     {
       "date": "2026-12-25",
+      "heure": "08:00",
       "fichier": "10-coccinelle.mp4",
       "titre": "La coccinelle, terreur des pucerons #Shorts",
       "description": "Une coccinelle adulte peut manger jusqu'à 50 pucerons par jour. Apprends à reconnaître sa larve et à la garder au jardin. 🐞 Abonne-toi pour une astuce agricole chaque jour !\n\nEN: An adult lady beetle can eat up to 50 aphids a day. Learn to spot its larva and keep it in your garden.\n\n#coccinelle #pucerons #luttebiologique #jardinage #agriculture #astuceagricole\n\nPhotos : Wikimedia Commons\n- Greyson Orlando, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Ladybug_aphids.JPG\n- Smithsonian Environmental Research Center, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Coccinella_septempunctata_SERC_06-02-16_(27363991161).jpg\n- S. Rae from Scotland, UK, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Coccinella_septempunctata_(7-spot_ladybird)_-_larva_-_Flickr_-_S._Rae.jpg\n- S. Rae from Scotland, UK, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Coccinella_septempunctata_(a_7-spot_nectaring_on_Sloe_blossom)_-_Flickr_-_S._Rae.jpg\n- Zeynel Cebeci, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Seven_Spotted-Ladybug_-_Coccinella_septempunctata.jpg\n- Piotr T. Czekala, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Coccinella_septempunctata_Ladybird_PiotrCzekala_01.jpg",
@@ -174,6 +185,7 @@
     },
     {
       "date": "2026-12-26",
+      "heure": "08:00",
       "fichier": "11-vers-de-terre.mp4",
       "titre": "Les vers de terre travaillent ton sol gratuitement #Shorts",
       "description": "Galeries, engrais naturel, eau qui entre mieux : les vers de terre sont de précieux alliés. Voici comment les garder. 🪱 Abonne-toi pour une astuce agricole chaque jour !\n\nEN: Earthworms help water soak in and enrich your soil. Here is how to keep them.\n\n#versdeterre #sol #santedessols #semisdirect #agriculture #astuceagricole\n\nPhotos : Wikimedia Commons\n- Donald Hobern from Copenhagen, Denmark, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Lumbricus_terrestris_(26559560801).jpg\n- Rosser1954, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Earthworm_(Lumbricus_terrestris)_burrow_entrance_and_leaf_plug,_Chapeltoun,_Scotland.JPG\n- DEFI-Écologique, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Turricule_de_ver_de_terre.jpg\n- Maggilautaro, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Soja_en_Siembra_Directa_sobre_rastrojo_de_Soja.jpg\n- s shepherd  schizoform on flickr, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Earthworm_dives.jpg\n- DidierFy, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lumbricidae_sp._10.2026_01.jpg",
@@ -191,6 +203,7 @@
     },
     {
       "date": "2026-12-27",
+      "heure": "08:00",
       "fichier": "12-fraisiers-en-hiver.mp4",
       "titre": "Protège tes fraisiers du froid avec de la paille #Shorts",
       "description": "Tes fraises de juin se protègent dès l'automne. Quand mettre la paille, et quand la retirer ? 🍓❄️ Abonne-toi pour une astuce agricole chaque jour !\n\nEN: When to cover strawberry plants with straw for winter, and when to remove it.\n\n#fraises #fraisiers #petitsfruits #hiver #jardinage #astuceagricole\n\nPhotos : Wikimedia Commons\n- Huysentruyt Aurélien, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Fraisiers_de_W%C3%A9pion_au_Jardin_des_petits_fruits.jpg\n- Radosław Botev, CC BY 3.0 pl, https://commons.wikimedia.org/wiki/File:Lutk%C3%B3wka_-_winter_2021_(2).jpg\n- Rasbak, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Aardbei_plant_(Fragaria_%C3%97_ananassa).jpg\n- SuSanA Secretariat, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Example_of_diversity_with_the_gardening_activities_-_Exemple_de_diversit%C3%A9_avec_les_activit%C3%A9s_de_agriculturales_(3267095310).jpg\n- Dominicus Johannes Bergsma., CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Bloem_van_een_tuinaardbei_(Fragaria_%C3%97ananassa),_026-04-2026._(d.j.b.)_01.jpg\n- Accidental Nomad, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Virginia_Beach_-_Strawberry_farm.jpg",
@@ -209,6 +222,7 @@
     },
     {
       "date": "2026-12-28",
+      "heure": "08:00",
       "fichier": "13-acarien-predateur.mp4",
       "titre": "Un acarien contre un acarien : la serre se défend #Shorts",
       "description": "Des points jaunes sur les feuilles ? C'est peut-être le tétranyque, et son ennemi est un autre acarien. 🕷️🌿 Abonne-toi pour une astuce agricole chaque jour !\n\nEN: Yellow dots on your leaves may be spider mites. A predatory mite can fight them in the greenhouse.\n\n#luttebiologique #tetranyque #serre #ravageurs #agriculture #astuceagricole\n\nPhotos : Wikimedia Commons\n- Rasbak, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Cucumis_sativus_and_Tetranychus_urticae,_komkommer_met_bonenspintmijt.jpg\n- division, CSIRO, CC BY 3.0, https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_23_Adult_and_Egg_Two_Spotted_Spider_Mites.jpg\n- Tiia Monto, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Greenhouse_interior.jpg\n- Attelabus, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Phytoseiulus_persimilis.jpg\n- Rasbak, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Stokboon_bonenspintmijt_Phaseolus_vulgaris_with_Tetranychus_urticae.jpg\n- AgroFidanishtjaHavolli, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:AgroFidanishtja_Havolli_cucumber_plants.jpg",
@@ -227,6 +241,7 @@
     },
     {
       "date": "2026-12-29",
+      "heure": "08:00",
       "fichier": "14-bleuets-sol-acide.mp4",
       "titre": "Pourquoi tes bleuets poussent mal #Shorts",
       "description": "Les bleuets veulent un sol bien acide, avec un pH de 4,5 à 5. Voici comment préparer leur terrain. 🫐 Abonne-toi pour une astuce agricole chaque jour !\n\nEN: Blueberries need acidic soil, with a pH of 4.5 to 5. Here is how to prepare it.\n\n#bleuets #petitsfruits #phdusol #jardinage #agriculture #astuceagricole\n\nPhotos : Wikimedia Commons\n- Aw58, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Bor%C3%B3wka_ameryka%C5%84ska_-_2025.07.24.jpg\n- Famartin, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:2013-08-25_14_02_03_Closeup_of_blueberries_along_the_shore_of_Spring_Lake_at_88_Lake_Road_in_Berlin,_New_York.jpg\n- U.S. Department of Agriculture, Public domain, https://commons.wikimedia.org/wiki/File:20110829-FSA-XX-0031_-_Flickr_-_USDAgov.jpg\n- Dennis G. Jarvis, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Spreading_straw_on_blueberries.jpg\n- Antony-22, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Blueberry_bush_2021a.jpg\n- Aw58, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Bor%C3%B3wka_ameryka%C5%84ska_-_2025.08.08.jpg",
@@ -244,6 +259,7 @@
     },
     {
       "date": "2026-12-30",
+      "heure": "08:00",
       "fichier": "15-lumiere-en-serre.mp4",
       "titre": "Des tomates en janvier : le secret des serres #Shorts",
       "description": "L'hiver, le soleil ne suffit pas aux tomates de serre. Voici comment les lampes prennent le relais. 🍅💡 Abonne-toi pour une astuce agricole chaque jour !\n\nEN: In winter, greenhouse tomatoes need more light than the sun gives. Here is how lamps help.\n\n#serre #tomates #eclairageDEL #hiver #agriculture #astuceagricole\n\nPhotos : Wikimedia Commons\n- Salvör Gissurardóttir, Public domain, https://commons.wikimedia.org/wiki/File:Rafl%C3%BDst_gr%C3%B3%C3%B0urh%C3%BAs_%C3%AD_Reykholti.jpg\n- Andrea_44 from Leamington, Ontario , Canada, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Greenhouses_(3285417473).jpg\n- ifarm.fi, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:IFarm.fi_Vertical_farm_Finland.jpg\n- Gogerr, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Solanum_lycopersicum_in_aquaponics_at_the_NC_Greenhouse_Nursery.jpg\n- Corey Burger from Victoria, Canada, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Tomatoes_close-up.jpg",
@@ -261,7 +277,7 @@
     },
     {
       "date": "2026-12-27",
-      "heure": "12:00",
+      "heure": "08:00",
       "type": "recap",
       "du": "2026-12-16",
       "au": "2026-12-23",
@@ -285,7 +301,7 @@
     },
     {
       "date": "2026-12-27",
-      "heure": "12:00",
+      "heure": "08:00",
       "type": "recap",
       "du": "2026-12-16",
       "au": "2026-12-26",

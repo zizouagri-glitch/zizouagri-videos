@@ -66,6 +66,10 @@ et le texte par-dessus (Python + cairo + ffmpeg). Les anciennes illustrations de
 6. Construire : `python3 moteur/construire.py semaines/<date>/semaine.py` (crée les MP4 avec voix et sous-titres dans `videos/`, et les .srt dans `sous-titres/`).
    Si « texte trop long » s'affiche, raccourcir ce texte lu et reconstruire. Les planches ne montrent pas les sous-titres : extraire une image
    par vidéo pendant une étape (`ffmpeg -ss 8 -i videos/NN.mp4 -frames:v 1 x.jpg`), la REGARDER (sous-titres lisibles, rien d'important caché).
+   **Heures de sortie** (choix d'Ibrahima, 21 déc. 2026, heure de Toronto) : Shorts à 12 h, récap du dimanche à 8 h.
+   Exception, période des fêtes du 24 déc. 2026 au 3 janv. 2027 inclus : TOUT à 8 h (mettre `"heure": "08:00"` sur chaque entrée de ces dates).
+   Pour une sortie à 8 h, la tâche quotidienne doit passer avant 8 h (elle passait à 10 h 23 le 21 déc. 2026 ; passage à 6 h 37 proposé à Ibrahima).
+   Une vidéo doit être approuvée au plus tard la veille au soir.
 7. Ajouter 7 entrées dans `calendrier.json` avec `"statut": "a_approuver"` : date, fichier, titre (< 100 caractères, finit par « #Shorts »),
    description (2 phrases + « Abonne-toi pour une astuce agricole chaque jour ! » + une ligne « EN: » qui résume en anglais + 5 à 8 mots-clics
    + à la fin les crédits photo affichés par `python3 moteur/photos.py credits <les 6 fichiers>`, obligatoires pour les licences CC BY), tags (ajouter « farming tips »). Ajouter les sujets à `sujets-publies.md`, et ajouter les 7 textes à la fin de `TEXTES-TIKTOK.md` (même format : date — titre, fichier, bloc « Texte »).
@@ -77,7 +81,7 @@ et le texte par-dessus (Python + cairo + ffmpeg). Les anciennes illustrations de
    (crée `videos/recap-<début>-au-<fin>.mp4`). Regarder une image extraite au milieu de la vidéo. Si le fichier dépasse 95 Mo
    (limite de téléversement 100 Mo), le réencoder plus léger (ffmpeg, -crf 26 ou plus) sous le même nom.
    S'il existe déjà une entrée recap pour ce dimanche, passer son statut à `"remplacee"` (elle ne sera pas publiée).
-   Ajouter une entrée : date = ce dimanche, `"heure": "12:00"`, `"type": "recap"`, `"du"`: début, `"au"`: fin,
+   Ajouter une entrée : date = ce dimanche, `"heure": "08:00"`, `"type": "recap"`, `"du"`: début, `"au"`: fin,
    fichier `recap-<début>-au-<fin>.mp4`, titre accrocheur SANS #Shorts (< 100 caractères, avec le vrai nombre d'astuces),
    description = 1 phrase qui résume + « Abonne-toi pour une astuce agricole chaque jour ! » + ligne « EN: » + les CHAPITRES affichés
    par recap.py (tels quels) + mots-clics + une ligne de crédits photo, `"statut": "a_approuver"`. Pas de texte TikTok pour le récap.
