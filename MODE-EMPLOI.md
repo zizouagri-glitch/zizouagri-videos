@@ -25,8 +25,9 @@ et le texte par-dessus (Python + cairo + ffmpeg). Les anciennes illustrations de
 ## Étapes de la tâche du lundi
 1. `sh moteur/installer.sh` (cairocffi, voix Piper, police Montserrat ; ffmpeg et Pillow sont en général déjà installés).
    La voix vient de raw.githubusercontent.com (huggingface est bloqué). Ne pas utiliser l'ancien modèle v0.0.2 de rhasspy/piper : il perd les voyelles nasales.
-2. Lire `sujets-publies.md` et `calendrier.json`. La semaine à créer couvre les 7 jours qui suivent la dernière date d'un Short du calendrier (ignorer les entrées `"type": "recap"`).
-3. Choisir 7 sujets nouveaux, variés entre les thèmes préférés. Un sujet = une idée simple et concrète, utile au grand public,
+2. Lire `sujets-publies.md` et `calendrier.json`. La semaine à créer couvre les 7 jours qui suivent la dernière date d'un Short du calendrier (ignorer les entrées `"type": "recap"`), **en sautant le dimanche** : soit 6 Shorts.
+   Règle d'Ibrahima du 27 déc. 2026 : le dimanche est réservé au récapitulatif, AUCUN Short le dimanche.
+3. Choisir 6 sujets nouveaux (un par jour, sauf le dimanche), variés entre les thèmes préférés. Un sujet = une idée simple et concrète, utile au grand public,
    aux jeunes agriculteurs et aux étudiants. Vérifier chaque chiffre et chaque fait par une recherche web (de préférence des sources
    gouvernementales ou universitaires : MAAARO/Ontario, Agriculture Canada, services de vulgarisation). Pas de marques, pas de logos,
    pas de personnes réelles, aucun conseil de dose de pesticide.
@@ -70,12 +71,12 @@ et le texte par-dessus (Python + cairo + ffmpeg). Les anciennes illustrations de
    Exception, période des fêtes du 24 déc. 2026 au 3 janv. 2027 inclus : TOUT à 8 h (mettre `"heure": "08:00"` sur chaque entrée de ces dates).
    Pour une sortie à 8 h, la tâche quotidienne doit passer avant 8 h (elle passait à 10 h 23 le 21 déc. 2026 ; passage à 6 h 37 proposé à Ibrahima).
    Une vidéo doit être approuvée au plus tard la veille au soir.
-7. Ajouter 7 entrées dans `calendrier.json` avec `"statut": "a_approuver"` : date, fichier, titre (< 100 caractères, finit par « #Shorts »),
+7. Ajouter 6 entrées (aucune un dimanche) dans `calendrier.json` avec `"statut": "a_approuver"` : date, fichier, titre (< 100 caractères, finit par « #Shorts »),
    description (2 phrases + « Abonne-toi pour une astuce agricole chaque jour ! » + une ligne « EN: » qui résume en anglais + 5 à 8 mots-clics
-   + à la fin les crédits photo affichés par `python3 moteur/photos.py credits <les 6 fichiers>`, obligatoires pour les licences CC BY), tags (ajouter « farming tips »). Ajouter les sujets à `sujets-publies.md`, et ajouter les 7 textes à la fin de `TEXTES-TIKTOK.md` (même format : date — titre, fichier, bloc « Texte »).
+   + à la fin les crédits photo affichés par `python3 moteur/photos.py credits <les 6 fichiers>`, obligatoires pour les licences CC BY), tags (ajouter « farming tips »). Ajouter les sujets à `sujets-publies.md`, et ajouter les 6 textes à la fin de `TEXTES-TIKTOK.md` (même format : date — titre, fichier, bloc « Texte »).
 7b. Récapitulatif (vidéo longue) — règle choisie par Ibrahima le 20 déc. 2026 : le récap d'un dimanche réunit TOUS les Shorts
-   publiés depuis le récap précédent jusqu'au samedi qui le précède (pas seulement les 7 Shorts créés ce lundi-là).
-   Le lundi, APRÈS avoir créé les 7 Shorts, faire le récap du dimanche qui vient (lundi + 6 jours) :
+   publiés depuis le récap précédent jusqu'au samedi qui le précède (pas seulement les Shorts créés ce lundi-là).
+   Le lundi, APRÈS avoir créé les 6 Shorts, faire le récap du dimanche qui vient (lundi + 6 jours) :
    début = le lendemain du champ `"au"` de la dernière entrée `"type": "recap"` du calendrier ; fin = le samedi (lundi + 5 jours).
    `python3 moteur/recap.py <début> <fin> --planche`, REGARDER les images de /tmp/recap/ (titres lisibles, pas coupés), puis sans `--planche`
    (crée `videos/recap-<début>-au-<fin>.mp4`). Regarder une image extraite au milieu de la vidéo. Si le fichier dépasse 95 Mo
@@ -86,6 +87,6 @@ et le texte par-dessus (Python + cairo + ffmpeg). Les anciennes illustrations de
    description = 1 phrase qui résume + « Abonne-toi pour une astuce agricole chaque jour ! » + ligne « EN: » + les CHAPITRES affichés
    par recap.py (tels quels) + mots-clics + une ligne de crédits photo, `"statut": "a_approuver"`. Pas de texte TikTok pour le récap.
 8. `git add -A && git commit && git push` (avec `-c push.negotiate=true`).
-9. Envoyer à Ibrahima les 7 vidéos (SendUserFile) et le tableau date / titre / description, puis lui demander d'approuver.
+9. Envoyer à Ibrahima les 6 vidéos et le récap (SendUserFile) et le tableau date / titre / description, puis lui demander d'approuver.
 10. Quand Ibrahima répond oui (pour tout ou partie), passer les entrées approuvées à `"statut": "approuvee"`, pousser, et confirmer.
     Corrections demandées : modifier, reconstruire, repousser, puis redemander l'accord. Ne jamais publier soi-même : c'est la tâche quotidienne qui téléverse.
