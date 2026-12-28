@@ -88,5 +88,7 @@ et le texte par-dessus (Python + cairo + ffmpeg). Les anciennes illustrations de
    par recap.py (tels quels) + mots-clics + une ligne de crédits photo, `"statut": "a_approuver"`. Pas de texte TikTok pour le récap.
 8. `git add -A && git commit && git push` (avec `-c push.negotiate=true`).
 9. Envoyer à Ibrahima les 6 vidéos et le récap (SendUserFile) et le tableau date / titre / description, puis lui demander d'approuver.
-10. Quand Ibrahima répond oui (pour tout ou partie), passer les entrées approuvées à `"statut": "approuvee"`, pousser, et confirmer.
+10. Quand Ibrahima répond clairement oui à la publication (pour tout ou partie), passer les entrées approuvées à `"statut": "approuvee"`, pousser, et confirmer.
     Corrections demandées : modifier, reconstruire, repousser, puis redemander l'accord. Ne jamais publier soi-même : c'est la tâche quotidienne qui téléverse.
+    Règle d'Ibrahima du 28 déc. 2026 : « Demande-moi avant de publier ». Un « Parfait », « OK » ou « super » ne vaut PAS accord :
+    lui reposer la question clairement (quelles vidéos, quelles dates) et attendre un oui explicite avant de passer une entrée à « approuvee ».
