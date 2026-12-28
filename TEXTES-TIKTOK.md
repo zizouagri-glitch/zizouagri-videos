@@ -181,3 +181,75 @@ EN: In winter, greenhouse tomatoes need more light than the sun gives. Here is h
 
 #serre #tomates #eclairageDEL #hiver #agriculture #astuceagricole
 ```
+
+## 2026-12-31 — Tes vieilles graines sont-elles encore bonnes ?
+Fichier : `videos/16-test-germination.mp4`
+
+Texte :
+```
+Avant d'acheter de nouvelles semences, fais le test de la serviette : 10 graines, un essuie-tout humide et quelques jours. Tu sauras si tes vieilles graines germent encore. 🌱 Abonne-toi pour une astuce agricole chaque jour !
+
+EN: The paper towel test tells you if your old seeds still sprout.
+
+#semences #germination #jardinage #potager #semis #astuceagricole
+```
+
+## 2027-01-01 — Mouches blanches en serre ? Une mini-guêpe t'aide
+Fichier : `videos/17-aleurode-encarsia.mp4`
+
+Texte :
+```
+Les petites mouches blanches de ta serre sont des aleurodes. Une mini-guêpe, Encarsia formosa, pond dans leurs larves, qui deviennent noires. 🪰🌿 Abonne-toi pour une astuce agricole chaque jour !
+
+EN: Whiteflies in the greenhouse? A tiny wasp, Encarsia formosa, lays its eggs in their larvae.
+
+#luttebiologique #aleurode #serre #ravageurs #agriculture #astuceagricole
+```
+
+## 2027-01-02 — Carottes, patates, oignons : où les garder l'hiver ?
+Fichier : `videos/18-conserver-legumes.mp4`
+
+Texte :
+```
+Chaque légume d'hiver a sa place : froid et humide pour les carottes, noir pour les pommes de terre, sec pour les oignons. 🥕🧅 Abonne-toi pour une astuce agricole chaque jour !
+
+EN: How to store carrots, beets, potatoes and onions for winter, and why to keep them away from apples.
+
+#conservation #legumes #hiver #potager #jardinage #astuceagricole
+```
+
+## 2027-01-04 — Sable, limon ou argile ? Le test du bocal
+Fichier : `videos/19-test-du-bocal.mp4`
+
+Texte :
+```
+Un bocal, de l'eau et un peu de terre : en 2 jours, tu vois la part de sable, de limon et d'argile de ton sol. 🫙🌍 Abonne-toi pour une astuce agricole chaque jour !
+
+EN: The jar test shows how much sand, silt and clay is in your soil.
+
+#sol #texturedusol #jardinage #agronomie #agriculture #astuceagricole
+```
+
+## 2027-01-05 — Comment tailler tes framboisiers
+Fichier : `videos/20-tailler-framboisiers.mp4`
+
+Texte :
+```
+Chaque tige de framboisier vit 2 ans. Coupe les vieilles tiges, garde les plus belles, et tes framboisiers redeviennent productifs. ✂️🌿 Abonne-toi pour une astuce agricole chaque jour !
+
+EN: How to prune raspberries: remove old canes and keep the healthiest new ones.
+
+#framboises #framboisiers #petitsfruits #taille #jardinage #astuceagricole
+```
+
+## 2027-01-06 — Du duvet gris sur tes plants ? La moisissure grise
+Fichier : `videos/21-moisissure-grise.mp4`
+
+Texte :
+```
+La moisissure grise (botrytis) adore l'air humide et les feuilles mouillées. Arrose le matin et fais circuler l'air pour la tenir loin. 🌫️🌱 Abonne-toi pour une astuce agricole chaque jour !
+
+EN: Grey mould loves humid air and wet leaves. Water in the morning and keep the air moving.
+
+#botrytis #moisissuregrise #serre #maladiesdesplantes #jardinage #astuceagricole
+```

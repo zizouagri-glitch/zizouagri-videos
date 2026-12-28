@@ -19,3 +19,9 @@ Thèmes à privilégier (choix d'Ibrahima) : serre et culture en hiver, ravageur
 | 13 | 2026-12-28 | Acarien prédateur contre tétranyque | serre / lutte biologique |
 | 14 | 2026-12-29 | Bleuets et sol acide | petits fruits / sols |
 | 15 | 2026-12-30 | Lumière en serre l'hiver | serre |
+| 16 | 2026-12-31 | Tester ses vieilles semences (test de la serviette) | jardinage maison |
+| 17 | 2027-01-01 | Aleurode en serre et mini-guêpe Encarsia | serre / lutte biologique |
+| 18 | 2027-01-02 | Conserver carottes, pommes de terre et oignons l'hiver | jardinage maison / hiver |
+| 19 | 2027-01-04 | Le test du bocal (texture du sol) | sols |
+| 20 | 2027-01-05 | Tailler les framboisiers | petits fruits |
+| 21 | 2027-01-06 | La moisissure grise (botrytis) et l'humidité | serre |
