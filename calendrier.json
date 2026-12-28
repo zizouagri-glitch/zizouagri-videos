@@ -339,7 +339,7 @@
         "astuce agricole",
         "farming tips"
       ],
-      "statut": "a_approuver",
+      "statut": "approuvee",
       "youtube_id": null
     },
     {
@@ -358,7 +358,7 @@
         "astuce agricole",
         "farming tips"
       ],
-      "statut": "a_approuver",
+      "statut": "approuvee",
       "youtube_id": null
     },
     {
@@ -377,7 +377,7 @@
         "astuce agricole",
         "farming tips"
       ],
-      "statut": "a_approuver",
+      "statut": "approuvee",
       "youtube_id": null
     },
     {
@@ -396,7 +396,7 @@
         "astuce agricole",
         "farming tips"
       ],
-      "statut": "a_approuver",
+      "statut": "approuvee",
       "youtube_id": null
     },
     {
@@ -415,7 +415,7 @@
         "astuce agricole",
         "farming tips"
       ],
-      "statut": "a_approuver",
+      "statut": "approuvee",
       "youtube_id": null
     },
     {
@@ -434,7 +434,7 @@
         "astuce agricole",
         "farming tips"
       ],
-      "statut": "a_approuver",
+      "statut": "approuvee",
       "youtube_id": null
     },
     {
@@ -457,7 +457,7 @@
         "jardinage",
         "farming tips"
       ],
-      "statut": "a_approuver",
+      "statut": "approuvee",
       "youtube_id": null
     }
   ]
