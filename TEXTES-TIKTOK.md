@@ -182,7 +182,7 @@ EN: In winter, greenhouse tomatoes need more light than the sun gives. Here is h
 #serre #tomates #eclairageDEL #hiver #agriculture #astuceagricole
 ```
 
-## 2026-12-31 — Tes vieilles graines sont-elles encore bonnes ?
+## 2027-01-07 — Tes vieilles graines sont-elles encore bonnes ?
 Fichier : `videos/16-test-germination.mp4`
 
 Texte :
@@ -194,7 +194,7 @@ EN: The paper towel test tells you if your old seeds still sprout.
 #semences #germination #jardinage #potager #semis #astuceagricole
 ```
 
-## 2027-01-01 — Mouches blanches en serre ? Une mini-guêpe t'aide
+## 2027-01-08 — Mouches blanches en serre ? Une mini-guêpe t'aide
 Fichier : `videos/17-aleurode-encarsia.mp4`
 
 Texte :
